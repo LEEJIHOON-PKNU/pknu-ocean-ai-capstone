@@ -1,0 +1,153 @@
+{
+  "eval_period": "2026-08-01 ~ 2026-10-15 (1,824 hours, 76 days, 7 Arctic seas)",
+  "natural_arctic_clear_le20_pct": 5.65,
+  "forecast_metrics": {
+    "horizon_1h": {
+      "auroc_gpu_ensemble": 0.8699,
+      "auroc_persistence": 0.971,
+      "brier_gpu_ensemble": 0.03937,
+      "brier_persistence": 0.02815,
+      "brier_skill_score_vs_climatology": 0.2611
+    },
+    "horizon_6h": {
+      "auroc_gpu_ensemble": 0.696,
+      "auroc_persistence": 0.8004,
+      "brier_gpu_ensemble": 0.05061,
+      "brier_persistence": 0.05135,
+      "brier_skill_score_vs_climatology": 0.0526
+    },
+    "horizon_12h": {
+      "auroc_gpu_ensemble": 0.6186,
+      "auroc_persistence": 0.6791,
+      "brier_gpu_ensemble": 0.05391,
+      "brier_persistence": 0.06054,
+      "brier_skill_score_vs_climatology": -0.0086
+    }
+  },
+  "schedulers": {
+    "round_robin": {
+      "total_shots": 228,
+      "clear_le20_shots": 10,
+      "usable_le35_shots": 20,
+      "wasted_gt20_shots": 218,
+      "clear_le20_usable_rate_pct": 4.39,
+      "usable_le35_rate_pct": 8.77,
+      "wasted_shot_rate_pct": 95.61,
+      "mean_cloud_cover_on_shots_pct": 87.57,
+      "unique_clear_sea_days": 10,
+      "per_sea_shots": {
+        "베링 해협": 33,
+        "축치해": 32,
+        "동시베리아해": 33,
+        "랍테프해": 32,
+        "빌키츠키 해협": 33,
+        "카라해": 33,
+        "바렌츠해": 32
+      },
+      "per_sea_clear_shots": {
+        "베링 해협": 2,
+        "축치해": 1,
+        "동시베리아해": 2,
+        "랍테프해": 1,
+        "빌키츠키 해협": 2,
+        "카라해": 1,
+        "바렌츠해": 1
+      }
+    },
+    "persistence_greedy": {
+      "total_shots": 228,
+      "clear_le20_shots": 18,
+      "usable_le35_shots": 28,
+      "wasted_gt20_shots": 210,
+      "clear_le20_usable_rate_pct": 7.89,
+      "usable_le35_rate_pct": 12.28,
+      "wasted_shot_rate_pct": 92.11,
+      "mean_cloud_cover_on_shots_pct": 84.55,
+      "unique_clear_sea_days": 16,
+      "per_sea_shots": {
+        "베링 해협": 32,
+        "축치해": 36,
+        "동시베리아해": 34,
+        "랍테프해": 21,
+        "빌키츠키 해협": 41,
+        "카라해": 32,
+        "바렌츠해": 32
+      },
+      "per_sea_clear_shots": {
+        "베링 해협": 4,
+        "축치해": 4,
+        "동시베리아해": 2,
+        "랍테프해": 2,
+        "빌키츠키 해협": 4,
+        "카라해": 1,
+        "바렌츠해": 1
+      }
+    },
+    "gpu_ensemble_rollout_matched_quota": {
+      "total_shots": 228,
+      "clear_le20_shots": 31,
+      "usable_le35_shots": 40,
+      "wasted_gt20_shots": 197,
+      "clear_le20_usable_rate_pct": 13.6,
+      "usable_le35_rate_pct": 17.54,
+      "wasted_shot_rate_pct": 86.4,
+      "mean_cloud_cover_on_shots_pct": 79.44,
+      "unique_clear_sea_days": 21,
+      "per_sea_shots": {
+        "베링 해협": 47,
+        "축치해": 49,
+        "동시베리아해": 28,
+        "랍테프해": 4,
+        "빌키츠키 해협": 10,
+        "카라해": 22,
+        "바렌츠해": 68
+      },
+      "per_sea_clear_shots": {
+        "베링 해협": 9,
+        "축치해": 6,
+        "동시베리아해": 4,
+        "랍테프해": 0,
+        "빌키츠키 해협": 1,
+        "카라해": 4,
+        "바렌츠해": 7
+      }
+    },
+    "gpu_ensemble_rollout_confidence_gated": {
+      "total_shots": 83,
+      "clear_le20_shots": 16,
+      "usable_le35_shots": 18,
+      "wasted_gt20_shots": 67,
+      "clear_le20_usable_rate_pct": 19.28,
+      "usable_le35_rate_pct": 21.69,
+      "wasted_shot_rate_pct": 80.72,
+      "mean_cloud_cover_on_shots_pct": 72.36,
+      "unique_clear_sea_days": 14,
+      "per_sea_shots": {
+        "베링 해협": 9,
+        "축치해": 24,
+        "동시베리아해": 6,
+        "랍테프해": 5,
+        "빌키츠키 해협": 3,
+        "카라해": 14,
+        "바렌츠해": 22
+      },
+      "per_sea_clear_shots": {
+        "베링 해협": 4,
+        "축치해": 3,
+        "동시베리아해": 1,
+        "랍테프해": 0,
+        "빌키츠키 해협": 1,
+        "카라해": 2,
+        "바렌츠해": 5
+      }
+    }
+  },
+  "comparisons": {
+    "clear_shots_gain_matched_vs_rr_x": 3.1,
+    "clear_shots_gain_matched_vs_pg_pct": 72.22,
+    "wasted_shot_count_reduction_gated_vs_rr_pct": 69.27,
+    "wasted_shot_count_reduction_gated_vs_pg_pct": 68.1,
+    "wasted_rate_reduction_matched_vs_rr_pct": 9.63
+  },
+  "total_exp3_sec": 48.98
+}

@@ -1,0 +1,4 @@
+{
+  "sim_only_constraint": true,
+  "headless_server_gui_limit": true
+}

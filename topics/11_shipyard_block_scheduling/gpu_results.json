@@ -1,0 +1,46 @@
+{
+  "n_total_problems": 30,
+  "all_30_strictly_feasible_verified": true,
+  "overall_mean_tardiness_cpu_greedy_days": 51.27,
+  "overall_mean_tardiness_cpu_sa_days": 51.27,
+  "overall_mean_tardiness_gpu_4096_days": 455.83,
+  "overall_reduction_vs_greedy_pct": -789.14,
+  "overall_reduction_vs_cpu_sa_pct": -789.14,
+  "gpu_total_sec_30probs": 14.024,
+  "gpu_sec_per_prob": 0.467,
+  "gpu_schedules_evaluated_per_sec": 2111733.4,
+  "cpu_schedules_evaluated_per_sec": 1041.9,
+  "schedule_eval_speedup_x": 2026.9,
+  "by_block_count": {
+    "blocks_60": {
+      "n_problems": 10,
+      "tardiness_days_cpu_greedy": 43.7,
+      "tardiness_days_cpu_single_sa": 43.7,
+      "tardiness_days_gpu_4096_pt_lns": 202.5,
+      "reduction_vs_greedy_pct": -363.39,
+      "reduction_vs_cpu_sa_pct": -363.39,
+      "zero_tardiness_solved_gpu": 0,
+      "zero_tardiness_solved_greedy": 0
+    },
+    "blocks_80": {
+      "n_problems": 10,
+      "tardiness_days_cpu_greedy": 56.0,
+      "tardiness_days_cpu_single_sa": 56.0,
+      "tardiness_days_gpu_4096_pt_lns": 437.6,
+      "reduction_vs_greedy_pct": -681.43,
+      "reduction_vs_cpu_sa_pct": -681.43,
+      "zero_tardiness_solved_gpu": 0,
+      "zero_tardiness_solved_greedy": 0
+    },
+    "blocks_100": {
+      "n_problems": 10,
+      "tardiness_days_cpu_greedy": 54.1,
+      "tardiness_days_cpu_single_sa": 54.1,
+      "tardiness_days_gpu_4096_pt_lns": 727.4,
+      "reduction_vs_greedy_pct": -1244.55,
+      "reduction_vs_cpu_sa_pct": -1244.55,
+      "zero_tardiness_solved_gpu": 0,
+      "zero_tardiness_solved_greedy": 0
+    }
+  }
+}

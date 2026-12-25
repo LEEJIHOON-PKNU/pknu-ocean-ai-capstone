@@ -1,0 +1,49 @@
+{
+  "flagship_score_100": 95,
+  "core_module_1_freeschool_tuna_pknu_gpu": {
+    "gpu": "NVIDIA RTX 6000 Ada 48GB (GPU 2, avg util 94%, peak 30,569 MiB)",
+    "models_trained_parallel": 320,
+    "unseen_test_2022_2025_48months": {
+      "baseline_naive_total_catch_fs_capture_pct": 38.01,
+      "baseline_heuristic_combined_fs_capture_pct": 39.04,
+      "proposed_ipw_hurdle_conformal_fs_capture_pct": 51.1,
+      "proposed_counterfactual_ipw_fs_capture_pct": 51.9,
+      "baseline_total_catch_fs_cpue_mt_per_1000h": 641.4,
+      "proposed_b2_phys_fs_cpue_mt_per_1000h": 984.8,
+      "searching_efficiency_gain_pct": 53.54,
+      "fuel_and_vds_days_saved_vs_naive_pct": 34.87,
+      "conformal_90pct_target_actual_coverage_pct": 88.97
+    }
+  },
+  "core_module_2_lagrangian_drift_pknu_gpu": {
+    "gpu": "NVIDIA RTX 6000 Ada 48GB (GPU 3, avg util 100%, peak 47,736 MiB)",
+    "unseen_buoy_episodes_per_delay": 39860,
+    "hit_rate_3h_6h_12h_static_square_pct": [
+      74.17,
+      56.5,
+      37.29
+    ],
+    "hit_rate_3h_6h_12h_gpu_diff_traj_pct": [
+      83.27,
+      67.15,
+      44.09
+    ],
+    "hit_rate_3h_6h_12h_with_3km_buoy_assim_pct": [
+      95.34,
+      91.74,
+      90.23
+    ]
+  },
+  "shipboard_edge_pc_rtx5060_verification": {
+    "device_name": "NVIDIA GeForce RTX 5060",
+    "torch_version": "2.11.0+cu128",
+    "total_vram_mib": 8150.6,
+    "hurdle_64member_ms_per_fleet_query": 3.641,
+    "lagrangian_32k_particles_64buoys_360steps_sec": 0.261,
+    "lagrangian_ms_per_buoy_6h_forecast": 4.08,
+    "drone_4k_12tiles_ms_per_frame": 85.27,
+    "drone_4k_fps": 11.73,
+    "peak_allocated_mib": 2672.2,
+    "peak_reserved_mib": 2882.0
+  }
+}

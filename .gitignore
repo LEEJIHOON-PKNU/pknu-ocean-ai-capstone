@@ -1,0 +1,28 @@
+# OS & Python cache
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Unrelated workspace subdirectories & Node artifacts
+node_modules/
+package.json
+package-lock.json
+library-seat-reservation/
+
+# Large raw datasets & model weights (reproducible via download commands in each topic README)
+*.zip
+*.parquet
+*.pt
+*.pth
+*.onnx
+*.torchscript
+*.zarr/
+*.nc
+*.xlsx
+
+# Temporary local job staging
+gpu_jobs/
+results/

@@ -1,0 +1,611 @@
+{
+  "meta": {
+    "candidate_sea_cells": 1232,
+    "top_5pct_pick": 62,
+    "val_period": "2018-01..2021-12 (48 months, t=396..443)",
+    "test_period": "2022-01..2025-12 (48 months, t=444..491)",
+    "test_total_fs_mt": 298935.2,
+    "test_total_ls_mt": 1317829.1,
+    "test_total_catch_mt": 1616764.4,
+    "test_kor_catch_mt": 58254.0,
+    "sipw_diagnostics": {
+      "mean_weight": 1.0,
+      "std_weight": 1.293,
+      "min_weight": 0.1533,
+      "max_weight": 13.226,
+      "effective_sample_size_ratio": 0.3743
+    },
+    "val_selected_dispatch_params": {
+      "gamma_propensity": 0.45,
+      "beta_hurdle": 1.25,
+      "lambda_cpue": 0.35
+    },
+    "best_val_ipw_variant": "ipw_lognormal"
+  },
+  "val": {
+    "Baseline 1: Last Month FS": {
+      "fs_capture_pct": 23.0,
+      "tot_capture_pct": 14.71,
+      "realized_fs_cpue": 860.7,
+      "realized_fs_cpue_incl_unobs": 863.8,
+      "zero_fs_rate_pct": 75.26,
+      "worst_decile_month_pct": 0.19,
+      "worst_quarter_pct": 4.98,
+      "worst2_quarter_pct": 5.35,
+      "median_month_fs_pct": 14.17,
+      "visited_selected_cells": 946,
+      "eff_selected_kfhours": 54.68,
+      "fs_captured_mt": 47231.8
+    },
+    "Baseline 2: 5-Yr Same Month FS": {
+      "fs_capture_pct": 24.11,
+      "tot_capture_pct": 21.74,
+      "realized_fs_cpue": 608.0,
+      "realized_fs_cpue_incl_unobs": 628.1,
+      "zero_fs_rate_pct": 82.18,
+      "worst_decile_month_pct": 9.07,
+      "worst_quarter_pct": 12.86,
+      "worst2_quarter_pct": 13.09,
+      "median_month_fs_pct": 25.09,
+      "visited_selected_cells": 1633,
+      "eff_selected_kfhours": 78.83,
+      "fs_captured_mt": 49507.5
+    },
+    "Baseline 3: Heuristic Combined FS": {
+      "fs_capture_pct": 28.63,
+      "tot_capture_pct": 24.54,
+      "realized_fs_cpue": 655.6,
+      "realized_fs_cpue_incl_unobs": 664.1,
+      "zero_fs_rate_pct": 80.53,
+      "worst_decile_month_pct": 8.9,
+      "worst_quarter_pct": 10.91,
+      "worst2_quarter_pct": 13.64,
+      "median_month_fs_pct": 30.01,
+      "visited_selected_cells": 1741,
+      "eff_selected_kfhours": 88.51,
+      "fs_captured_mt": 58780.3
+    },
+    "Baseline 4: Naive Total Catch (FS+LS)": {
+      "fs_capture_pct": 32.47,
+      "tot_capture_pct": 36.48,
+      "realized_fs_cpue": 514.0,
+      "realized_fs_cpue_incl_unobs": 518.1,
+      "zero_fs_rate_pct": 80.58,
+      "worst_decile_month_pct": 6.39,
+      "worst_quarter_pct": 6.22,
+      "worst2_quarter_pct": 13.58,
+      "median_month_fs_pct": 37.55,
+      "visited_selected_cells": 2204,
+      "eff_selected_kfhours": 128.66,
+      "fs_captured_mt": 66667.5
+    },
+    "Model A0: Hurdle Deep Ensemble (No-IPW, LogNormal)": {
+      "fs_capture_pct": 39.5,
+      "tot_capture_pct": 30.55,
+      "realized_fs_cpue": 682.7,
+      "realized_fs_cpue_incl_unobs": 700.1,
+      "zero_fs_rate_pct": 79.09,
+      "worst_decile_month_pct": 4.41,
+      "worst_quarter_pct": 11.6,
+      "worst2_quarter_pct": 12.14,
+      "median_month_fs_pct": 41.74,
+      "visited_selected_cells": 2080,
+      "eff_selected_kfhours": 115.84,
+      "fs_captured_mt": 81101.9
+    },
+    "Model A1: Hurdle Deep Ensemble (IPW, LogNormal)": {
+      "fs_capture_pct": 41.85,
+      "tot_capture_pct": 31.14,
+      "realized_fs_cpue": 714.2,
+      "realized_fs_cpue_incl_unobs": 731.1,
+      "zero_fs_rate_pct": 78.66,
+      "worst_decile_month_pct": 4.58,
+      "worst_quarter_pct": 11.44,
+      "worst2_quarter_pct": 12.06,
+      "median_month_fs_pct": 42.17,
+      "visited_selected_cells": 2095,
+      "eff_selected_kfhours": 117.55,
+      "fs_captured_mt": 85940.0
+    },
+    "Model A2: Hurdle Deep Ensemble (IPW, Tweedie p=1.5)": {
+      "fs_capture_pct": 41.07,
+      "tot_capture_pct": 30.45,
+      "realized_fs_cpue": 704.8,
+      "realized_fs_cpue_incl_unobs": 722.3,
+      "zero_fs_rate_pct": 78.83,
+      "worst_decile_month_pct": 4.22,
+      "worst_quarter_pct": 11.66,
+      "worst2_quarter_pct": 13.48,
+      "median_month_fs_pct": 40.92,
+      "visited_selected_cells": 2102,
+      "eff_selected_kfhours": 116.75,
+      "fs_captured_mt": 84321.9
+    },
+    "Model A3: Hurdle Deep Ensemble (IPW, Effort-Offset Poisson)": {
+      "fs_capture_pct": 41.94,
+      "tot_capture_pct": 30.96,
+      "realized_fs_cpue": 716.8,
+      "realized_fs_cpue_incl_unobs": 734.4,
+      "zero_fs_rate_pct": 79.04,
+      "worst_decile_month_pct": 4.17,
+      "worst_quarter_pct": 11.69,
+      "worst2_quarter_pct": 11.96,
+      "median_month_fs_pct": 40.05,
+      "visited_selected_cells": 2094,
+      "eff_selected_kfhours": 117.25,
+      "fs_captured_mt": 86108.9
+    },
+    "Ablation A0-CF: Causal Dispatch without IPW (gamma=0, no_ipw)": {
+      "fs_capture_pct": 36.63,
+      "tot_capture_pct": 27.7,
+      "realized_fs_cpue": 705.2,
+      "realized_fs_cpue_incl_unobs": 728.2,
+      "zero_fs_rate_pct": 77.91,
+      "worst_decile_month_pct": 3.7,
+      "worst_quarter_pct": 11.16,
+      "worst2_quarter_pct": 11.31,
+      "median_month_fs_pct": 39.47,
+      "visited_selected_cells": 1870,
+      "eff_selected_kfhours": 103.3,
+      "fs_captured_mt": 75223.7
+    },
+    "Model A-CF: Pure Counterfactual Hurdle (gamma=0, ipw_lognormal)": {
+      "fs_capture_pct": 36.1,
+      "tot_capture_pct": 27.73,
+      "realized_fs_cpue": 704.3,
+      "realized_fs_cpue_incl_unobs": 712.6,
+      "zero_fs_rate_pct": 78.56,
+      "worst_decile_month_pct": 4.68,
+      "worst_quarter_pct": 9.06,
+      "worst2_quarter_pct": 10.4,
+      "median_month_fs_pct": 37.15,
+      "visited_selected_cells": 1926,
+      "eff_selected_kfhours": 104.02,
+      "fs_captured_mt": 74119.7
+    },
+    "Model B1: ipw_lognormal (64-Member) + Split-Conformal LCB": {
+      "fs_capture_pct": 41.17,
+      "tot_capture_pct": 30.32,
+      "realized_fs_cpue": 715.4,
+      "realized_fs_cpue_incl_unobs": 733.1,
+      "zero_fs_rate_pct": 79.06,
+      "worst_decile_month_pct": 4.54,
+      "worst_quarter_pct": 11.35,
+      "worst2_quarter_pct": 12.01,
+      "median_month_fs_pct": 41.73,
+      "visited_selected_cells": 2077,
+      "eff_selected_kfhours": 115.31,
+      "fs_captured_mt": 84530.2
+    },
+    "Model B2: Causal IPW LogNormal+Poisson (128-Member) + Split-Conformal LCB": {
+      "fs_capture_pct": 34.35,
+      "tot_capture_pct": 25.37,
+      "realized_fs_cpue": 712.0,
+      "realized_fs_cpue_incl_unobs": 723.9,
+      "zero_fs_rate_pct": 78.86,
+      "worst_decile_month_pct": 3.12,
+      "worst_quarter_pct": 7.53,
+      "worst2_quarter_pct": 9.21,
+      "median_month_fs_pct": 35.77,
+      "visited_selected_cells": 1864,
+      "eff_selected_kfhours": 97.44,
+      "fs_captured_mt": 70537.6
+    },
+    "Model B2-Phys: Physical-Scale IPW Hurdle + Split-Conformal High-CPUE LCB": {
+      "fs_capture_pct": 35.71,
+      "tot_capture_pct": 24.4,
+      "realized_fs_cpue": 764.9,
+      "realized_fs_cpue_incl_unobs": 788.4,
+      "zero_fs_rate_pct": 78.77,
+      "worst_decile_month_pct": 4.5,
+      "worst_quarter_pct": 8.34,
+      "worst2_quarter_pct": 12.39,
+      "median_month_fs_pct": 36.07,
+      "visited_selected_cells": 1851,
+      "eff_selected_kfhours": 93.0,
+      "fs_captured_mt": 73323.1
+    },
+    "Benchmark: Total-Catch Hurdle + Conformal LCB (vs tuna_grounds.py)": {
+      "fs_capture_pct": 50.22,
+      "tot_capture_pct": 40.55,
+      "realized_fs_cpue": 674.6,
+      "realized_fs_cpue_incl_unobs": 685.5,
+      "zero_fs_rate_pct": 79.6,
+      "worst_decile_month_pct": 4.87,
+      "worst_quarter_pct": 9.7,
+      "worst2_quarter_pct": 15.62,
+      "median_month_fs_pct": 46.73,
+      "visited_selected_cells": 2441,
+      "eff_selected_kfhours": 150.43,
+      "fs_captured_mt": 103123.5
+    },
+    "Model B3: Joint FAD-Transition Hurdle + Conformal LCB": {
+      "fs_capture_pct": 49.23,
+      "tot_capture_pct": 36.15,
+      "realized_fs_cpue": 734.7,
+      "realized_fs_cpue_incl_unobs": 748.9,
+      "zero_fs_rate_pct": 78.66,
+      "worst_decile_month_pct": 9.52,
+      "worst_quarter_pct": 17.6,
+      "worst2_quarter_pct": 18.86,
+      "median_month_fs_pct": 48.29,
+      "visited_selected_cells": 2287,
+      "eff_selected_kfhours": 134.97,
+      "fs_captured_mt": 101077.7
+    }
+  },
+  "test": {
+    "Baseline 1: Last Month FS": {
+      "fs_capture_pct": 30.65,
+      "tot_capture_pct": 22.32,
+      "realized_fs_cpue": 806.6,
+      "realized_fs_cpue_incl_unobs": 808.3,
+      "zero_fs_rate_pct": 65.77,
+      "worst_decile_month_pct": 0.57,
+      "worst_quarter_pct": 3.57,
+      "worst2_quarter_pct": 9.05,
+      "median_month_fs_pct": 30.7,
+      "visited_selected_cells": 1405,
+      "eff_selected_kfhours": 113.37,
+      "fs_captured_mt": 91629.5
+    },
+    "Baseline 2: 5-Yr Same Month FS": {
+      "fs_capture_pct": 29.52,
+      "tot_capture_pct": 23.1,
+      "realized_fs_cpue": 742.1,
+      "realized_fs_cpue_incl_unobs": 744.2,
+      "zero_fs_rate_pct": 77.1,
+      "worst_decile_month_pct": 2.39,
+      "worst_quarter_pct": 5.7,
+      "worst2_quarter_pct": 5.96,
+      "median_month_fs_pct": 24.8,
+      "visited_selected_cells": 1917,
+      "eff_selected_kfhours": 118.57,
+      "fs_captured_mt": 88238.5
+    },
+    "Baseline 3: Heuristic Combined FS": {
+      "fs_capture_pct": 39.04,
+      "tot_capture_pct": 27.33,
+      "realized_fs_cpue": 815.7,
+      "realized_fs_cpue_incl_unobs": 817.7,
+      "zero_fs_rate_pct": 73.11,
+      "worst_decile_month_pct": 5.56,
+      "worst_quarter_pct": 13.2,
+      "worst2_quarter_pct": 15.64,
+      "median_month_fs_pct": 31.73,
+      "visited_selected_cells": 2038,
+      "eff_selected_kfhours": 142.73,
+      "fs_captured_mt": 116707.0
+    },
+    "Baseline 4: Naive Total Catch (FS+LS)": {
+      "fs_capture_pct": 38.01,
+      "tot_capture_pct": 37.97,
+      "realized_fs_cpue": 641.4,
+      "realized_fs_cpue_incl_unobs": 643.2,
+      "zero_fs_rate_pct": 72.06,
+      "worst_decile_month_pct": 6.77,
+      "worst_quarter_pct": 17.8,
+      "worst2_quarter_pct": 19.32,
+      "median_month_fs_pct": 34.68,
+      "visited_selected_cells": 2280,
+      "eff_selected_kfhours": 176.69,
+      "fs_captured_mt": 113639.4
+    },
+    "Model A0: Hurdle Deep Ensemble (No-IPW, LogNormal)": {
+      "fs_capture_pct": 50.38,
+      "tot_capture_pct": 35.18,
+      "realized_fs_cpue": 849.9,
+      "realized_fs_cpue_incl_unobs": 853.6,
+      "zero_fs_rate_pct": 70.03,
+      "worst_decile_month_pct": 6.99,
+      "worst_quarter_pct": 20.55,
+      "worst2_quarter_pct": 22.01,
+      "median_month_fs_pct": 44.29,
+      "visited_selected_cells": 2336,
+      "eff_selected_kfhours": 176.43,
+      "fs_captured_mt": 150598.6
+    },
+    "Model A1: Hurdle Deep Ensemble (IPW, LogNormal)": {
+      "fs_capture_pct": 50.95,
+      "tot_capture_pct": 35.11,
+      "realized_fs_cpue": 850.8,
+      "realized_fs_cpue_incl_unobs": 855.0,
+      "zero_fs_rate_pct": 70.81,
+      "worst_decile_month_pct": 7.48,
+      "worst_quarter_pct": 21.5,
+      "worst2_quarter_pct": 22.01,
+      "median_month_fs_pct": 43.26,
+      "visited_selected_cells": 2350,
+      "eff_selected_kfhours": 178.15,
+      "fs_captured_mt": 152319.8
+    },
+    "Model A2: Hurdle Deep Ensemble (IPW, Tweedie p=1.5)": {
+      "fs_capture_pct": 51.89,
+      "tot_capture_pct": 35.29,
+      "realized_fs_cpue": 494.0,
+      "realized_fs_cpue_incl_unobs": 496.1,
+      "zero_fs_rate_pct": 70.27,
+      "worst_decile_month_pct": 6.95,
+      "worst_quarter_pct": 21.98,
+      "worst2_quarter_pct": 22.05,
+      "median_month_fs_pct": 44.36,
+      "visited_selected_cells": 2348,
+      "eff_selected_kfhours": 312.71,
+      "fs_captured_mt": 155125.6
+    },
+    "Model A3: Hurdle Deep Ensemble (IPW, Effort-Offset Poisson)": {
+      "fs_capture_pct": 50.64,
+      "tot_capture_pct": 35.34,
+      "realized_fs_cpue": 839.4,
+      "realized_fs_cpue_incl_unobs": 843.0,
+      "zero_fs_rate_pct": 70.53,
+      "worst_decile_month_pct": 7.49,
+      "worst_quarter_pct": 18.85,
+      "worst2_quarter_pct": 20.66,
+      "median_month_fs_pct": 41.58,
+      "visited_selected_cells": 2348,
+      "eff_selected_kfhours": 179.55,
+      "fs_captured_mt": 151373.2
+    },
+    "Ablation A0-CF: Causal Dispatch without IPW (gamma=0, no_ipw)": {
+      "fs_capture_pct": 49.63,
+      "tot_capture_pct": 32.32,
+      "realized_fs_cpue": 910.9,
+      "realized_fs_cpue_incl_unobs": 917.8,
+      "zero_fs_rate_pct": 69.01,
+      "worst_decile_month_pct": 6.61,
+      "worst_quarter_pct": 19.74,
+      "worst2_quarter_pct": 22.34,
+      "median_month_fs_pct": 44.68,
+      "visited_selected_cells": 2165,
+      "eff_selected_kfhours": 161.63,
+      "fs_captured_mt": 148347.6
+    },
+    "Model A-CF: Pure Counterfactual Hurdle (gamma=0, ipw_lognormal)": {
+      "fs_capture_pct": 51.9,
+      "tot_capture_pct": 33.07,
+      "realized_fs_cpue": 919.1,
+      "realized_fs_cpue_incl_unobs": 926.8,
+      "zero_fs_rate_pct": 69.83,
+      "worst_decile_month_pct": 6.84,
+      "worst_quarter_pct": 22.35,
+      "worst2_quarter_pct": 24.86,
+      "median_month_fs_pct": 41.01,
+      "visited_selected_cells": 2231,
+      "eff_selected_kfhours": 167.39,
+      "fs_captured_mt": 155148.9
+    },
+    "Model B1: ipw_lognormal (64-Member) + Split-Conformal LCB": {
+      "fs_capture_pct": 50.27,
+      "tot_capture_pct": 35.0,
+      "realized_fs_cpue": 842.7,
+      "realized_fs_cpue_incl_unobs": 846.4,
+      "zero_fs_rate_pct": 70.69,
+      "worst_decile_month_pct": 7.63,
+      "worst_quarter_pct": 18.85,
+      "worst2_quarter_pct": 19.21,
+      "median_month_fs_pct": 41.22,
+      "visited_selected_cells": 2344,
+      "eff_selected_kfhours": 177.55,
+      "fs_captured_mt": 150274.1
+    },
+    "Model B2: Causal IPW LogNormal+Poisson (128-Member) + Split-Conformal LCB": {
+      "fs_capture_pct": 50.13,
+      "tot_capture_pct": 31.8,
+      "realized_fs_cpue": 914.3,
+      "realized_fs_cpue_incl_unobs": 922.2,
+      "zero_fs_rate_pct": 70.38,
+      "worst_decile_month_pct": 6.81,
+      "worst_quarter_pct": 22.58,
+      "worst2_quarter_pct": 22.62,
+      "median_month_fs_pct": 40.83,
+      "visited_selected_cells": 2208,
+      "eff_selected_kfhours": 162.49,
+      "fs_captured_mt": 149856.5
+    },
+    "Model B2-Phys: Physical-Scale IPW Hurdle + Split-Conformal High-CPUE LCB": {
+      "fs_capture_pct": 51.1,
+      "tot_capture_pct": 29.74,
+      "realized_fs_cpue": 984.8,
+      "realized_fs_cpue_incl_unobs": 993.2,
+      "zero_fs_rate_pct": 71.45,
+      "worst_decile_month_pct": 7.95,
+      "worst_quarter_pct": 22.32,
+      "worst2_quarter_pct": 22.88,
+      "median_month_fs_pct": 39.85,
+      "visited_selected_cells": 2186,
+      "eff_selected_kfhours": 153.81,
+      "fs_captured_mt": 152759.1
+    },
+    "Benchmark: Total-Catch Hurdle + Conformal LCB (vs tuna_grounds.py)": {
+      "fs_capture_pct": 41.16,
+      "tot_capture_pct": 39.37,
+      "realized_fs_cpue": 639.2,
+      "realized_fs_cpue_incl_unobs": 640.5,
+      "zero_fs_rate_pct": 73.21,
+      "worst_decile_month_pct": 3.07,
+      "worst_quarter_pct": 11.45,
+      "worst2_quarter_pct": 12.7,
+      "median_month_fs_pct": 35.11,
+      "visited_selected_cells": 2475,
+      "eff_selected_kfhours": 192.11,
+      "fs_captured_mt": 123043.0
+    },
+    "Model B3: Joint FAD-Transition Hurdle + Conformal LCB": {
+      "fs_capture_pct": 49.65,
+      "tot_capture_pct": 38.75,
+      "realized_fs_cpue": 766.2,
+      "realized_fs_cpue_incl_unobs": 767.8,
+      "zero_fs_rate_pct": 71.47,
+      "worst_decile_month_pct": 7.03,
+      "worst_quarter_pct": 15.51,
+      "worst2_quarter_pct": 18.29,
+      "median_month_fs_pct": 41.79,
+      "visited_selected_cells": 2464,
+      "eff_selected_kfhours": 193.32,
+      "fs_captured_mt": 148430.9
+    }
+  },
+  "conformal_diagnostics": {
+    "no_ipw": {
+      "target_90pct": {
+        "q_quantile": 2.4018,
+        "empirical_test_coverage_pct": 89.76
+      },
+      "target_85pct": {
+        "q_quantile": 1.9236,
+        "empirical_test_coverage_pct": 85.41
+      },
+      "target_80pct": {
+        "q_quantile": 1.4492,
+        "empirical_test_coverage_pct": 80.0
+      }
+    },
+    "ipw_lognormal": {
+      "target_90pct": {
+        "q_quantile": 2.4681,
+        "empirical_test_coverage_pct": 88.97
+      },
+      "target_85pct": {
+        "q_quantile": 2.0123,
+        "empirical_test_coverage_pct": 85.57
+      },
+      "target_80pct": {
+        "q_quantile": 1.5183,
+        "empirical_test_coverage_pct": 78.57
+      }
+    },
+    "ipw_tweedie": {
+      "target_90pct": {
+        "q_quantile": 3.9831,
+        "empirical_test_coverage_pct": 87.59
+      },
+      "target_85pct": {
+        "q_quantile": 3.4857,
+        "empirical_test_coverage_pct": 83.5
+      },
+      "target_80pct": {
+        "q_quantile": 2.882,
+        "empirical_test_coverage_pct": 76.82
+      }
+    },
+    "ipw_poisson_offset": {
+      "target_90pct": {
+        "q_quantile": 3.9179,
+        "empirical_test_coverage_pct": 87.8
+      },
+      "target_85pct": {
+        "q_quantile": 3.356,
+        "empirical_test_coverage_pct": 83.13
+      },
+      "target_80pct": {
+        "q_quantile": 2.852,
+        "empirical_test_coverage_pct": 76.76
+      }
+    },
+    "Model B1: ipw_lognormal (64-Member) + Split-Conformal LCB": {
+      "val_cv_selected_alpha": 0.4,
+      "target_coverage_pct": 60.0,
+      "conformal_q_1_minus_alpha": 0.7144,
+      "empirical_test_coverage_pct": 62.81
+    },
+    "Model B2: Causal IPW LogNormal+Poisson (128-Member) + Split-Conformal LCB": {
+      "val_cv_selected_alpha": 0.35,
+      "target_coverage_pct": 65.0,
+      "conformal_q_1_minus_alpha": 1.4117,
+      "empirical_test_coverage_pct": 67.69
+    },
+    "Model B2-Phys: Physical-Scale IPW Hurdle + Split-Conformal High-CPUE LCB": {
+      "val_cv_selected_alpha": 0.35,
+      "target_coverage_pct": 65.0,
+      "conformal_q_1_minus_alpha": 1.0702,
+      "empirical_test_coverage_pct": 67.69
+    }
+  },
+  "economic_impact": {
+    "Model A1: Hurdle Deep Ensemble (IPW, LogNormal)": {
+      "target_annual_fs_mt": 15000.0,
+      "required_fhours_model": 17630.5,
+      "required_fhours_naive_total": 23386.3,
+      "required_fhours_heuristic_fs": 18389.1,
+      "effort_reduction_vs_naive_total_pct": 24.61,
+      "effort_reduction_vs_heuristic_fs_pct": 4.13,
+      "vessel_days_saved_vs_naive_total": 442.8,
+      "vessel_days_saved_vs_heuristic_fs": 58.4,
+      "fuel_mt_saved_vs_naive_total": 11511.8,
+      "fuel_mt_saved_vs_heuristic_fs": 1517.3,
+      "annual_usd_saved_vs_naive_total": 11591451.0,
+      "annual_usd_saved_vs_heuristic_fs": 1527801.0
+    },
+    "Model A-CF: Pure Counterfactual Hurdle (gamma=0, ipw_lognormal)": {
+      "target_annual_fs_mt": 15000.0,
+      "required_fhours_model": 16320.3,
+      "required_fhours_naive_total": 23386.3,
+      "required_fhours_heuristic_fs": 18389.1,
+      "effort_reduction_vs_naive_total_pct": 30.21,
+      "effort_reduction_vs_heuristic_fs_pct": 11.25,
+      "vessel_days_saved_vs_naive_total": 543.5,
+      "vessel_days_saved_vs_heuristic_fs": 159.1,
+      "fuel_mt_saved_vs_naive_total": 14132.1,
+      "fuel_mt_saved_vs_heuristic_fs": 4137.6,
+      "annual_usd_saved_vs_naive_total": 14229895.0,
+      "annual_usd_saved_vs_heuristic_fs": 4166246.0
+    },
+    "Model B1: ipw_lognormal (64-Member) + Split-Conformal LCB": {
+      "target_annual_fs_mt": 15000.0,
+      "required_fhours_model": 17799.9,
+      "required_fhours_naive_total": 23386.3,
+      "required_fhours_heuristic_fs": 18389.1,
+      "effort_reduction_vs_naive_total_pct": 23.89,
+      "effort_reduction_vs_heuristic_fs_pct": 3.2,
+      "vessel_days_saved_vs_naive_total": 429.7,
+      "vessel_days_saved_vs_heuristic_fs": 45.3,
+      "fuel_mt_saved_vs_naive_total": 11172.8,
+      "fuel_mt_saved_vs_heuristic_fs": 1178.4,
+      "annual_usd_saved_vs_naive_total": 11250177.0,
+      "annual_usd_saved_vs_heuristic_fs": 1186528.0
+    },
+    "Model B2: Causal IPW LogNormal+Poisson (128-Member) + Split-Conformal LCB": {
+      "target_annual_fs_mt": 15000.0,
+      "required_fhours_model": 16406.0,
+      "required_fhours_naive_total": 23386.3,
+      "required_fhours_heuristic_fs": 18389.1,
+      "effort_reduction_vs_naive_total_pct": 29.85,
+      "effort_reduction_vs_heuristic_fs_pct": 10.78,
+      "vessel_days_saved_vs_naive_total": 536.9,
+      "vessel_days_saved_vs_heuristic_fs": 152.5,
+      "fuel_mt_saved_vs_naive_total": 13960.7,
+      "fuel_mt_saved_vs_heuristic_fs": 3966.2,
+      "annual_usd_saved_vs_naive_total": 14057348.0,
+      "annual_usd_saved_vs_heuristic_fs": 3993699.0
+    },
+    "Model B2-Phys: Physical-Scale IPW Hurdle + Split-Conformal High-CPUE LCB": {
+      "target_annual_fs_mt": 15000.0,
+      "required_fhours_model": 15231.5,
+      "required_fhours_naive_total": 23386.3,
+      "required_fhours_heuristic_fs": 18389.1,
+      "effort_reduction_vs_naive_total_pct": 34.87,
+      "effort_reduction_vs_heuristic_fs_pct": 17.17,
+      "vessel_days_saved_vs_naive_total": 627.3,
+      "vessel_days_saved_vs_heuristic_fs": 242.9,
+      "fuel_mt_saved_vs_naive_total": 16309.6,
+      "fuel_mt_saved_vs_heuristic_fs": 6315.2,
+      "annual_usd_saved_vs_naive_total": 16422560.0,
+      "annual_usd_saved_vs_heuristic_fs": 6358910.0
+    },
+    "Model B3: Joint FAD-Transition Hurdle + Conformal LCB": {
+      "target_annual_fs_mt": 15000.0,
+      "required_fhours_model": 19577.1,
+      "required_fhours_naive_total": 23386.3,
+      "required_fhours_heuristic_fs": 18389.1,
+      "effort_reduction_vs_naive_total_pct": 16.29,
+      "effort_reduction_vs_heuristic_fs_pct": -6.46,
+      "vessel_days_saved_vs_naive_total": 293.0,
+      "vessel_days_saved_vs_heuristic_fs": -91.4,
+      "fuel_mt_saved_vs_naive_total": 7618.4,
+      "fuel_mt_saved_vs_heuristic_fs": -2376.0,
+      "annual_usd_saved_vs_naive_total": 7671160.0,
+      "annual_usd_saved_vs_heuristic_fs": -2392490.0
+    }
+  }
+}

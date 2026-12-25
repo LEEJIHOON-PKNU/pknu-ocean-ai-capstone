@@ -1,0 +1,78 @@
+{
+  "n_hours": 17544,
+  "mean_ws_150m": 8.88,
+  "mc_samples": 128,
+  "gap_5D": {
+    "spacing_D": 5,
+    "aep_no_wake_gwh": 1798.68,
+    "aep_baseline_0deg_gwh": 1648.31,
+    "wake_loss_pct": 8.36,
+    "ideal_0err_gross_gain_det_pct": 3.393,
+    "ideal_0err_gross_gain_rob_pct": 1.748,
+    "jitter_6deg_gross_gain_det_pct": 0.517,
+    "jitter_6deg_gross_gain_rob_pct": 0.936,
+    "jitter_6deg_net_gain_det_pct": -0.976,
+    "jitter_6deg_net_gain_rob_pct": 0.439,
+    "mean_active_yaw_det_deg": 8.04,
+    "mean_active_yaw_rob_deg": 3.83,
+    "extra_slew_deg_per_turb_yr_det": 58396.0,
+    "extra_slew_deg_per_turb_yr_rob": 20157.0,
+    "sensitivity_by_jitter": {
+      "jitter_4deg": {
+        "gross_gain_det_pct": 1.468,
+        "gross_gain_rob_pct": 1.28,
+        "net_gain_after_wear_det_pct": -0.025,
+        "net_gain_after_wear_rob_pct": 0.784
+      },
+      "jitter_6deg": {
+        "gross_gain_det_pct": 0.517,
+        "gross_gain_rob_pct": 0.936,
+        "net_gain_after_wear_det_pct": -0.976,
+        "net_gain_after_wear_rob_pct": 0.439
+      },
+      "jitter_8deg": {
+        "gross_gain_det_pct": -0.048,
+        "gross_gain_rob_pct": 0.654,
+        "net_gain_after_wear_det_pct": -1.541,
+        "net_gain_after_wear_rob_pct": 0.158
+      }
+    }
+  },
+  "gap_7D": {
+    "spacing_D": 7,
+    "aep_no_wake_gwh": 1798.68,
+    "aep_baseline_0deg_gwh": 1714.52,
+    "wake_loss_pct": 4.68,
+    "ideal_0err_gross_gain_det_pct": 1.412,
+    "ideal_0err_gross_gain_rob_pct": 0.396,
+    "jitter_6deg_gross_gain_det_pct": -0.182,
+    "jitter_6deg_gross_gain_rob_pct": 0.193,
+    "jitter_6deg_net_gain_det_pct": -1.294,
+    "jitter_6deg_net_gain_rob_pct": 0.009,
+    "mean_active_yaw_det_deg": 6.14,
+    "mean_active_yaw_rob_deg": 1.55,
+    "extra_slew_deg_per_turb_yr_det": 47618.0,
+    "extra_slew_deg_per_turb_yr_rob": 8978.0,
+    "sensitivity_by_jitter": {
+      "jitter_4deg": {
+        "gross_gain_det_pct": 0.311,
+        "gross_gain_rob_pct": 0.284,
+        "net_gain_after_wear_det_pct": -0.802,
+        "net_gain_after_wear_rob_pct": 0.099
+      },
+      "jitter_6deg": {
+        "gross_gain_det_pct": -0.182,
+        "gross_gain_rob_pct": 0.193,
+        "net_gain_after_wear_det_pct": -1.294,
+        "net_gain_after_wear_rob_pct": 0.009
+      },
+      "jitter_8deg": {
+        "gross_gain_det_pct": -0.461,
+        "gross_gain_rob_pct": 0.121,
+        "net_gain_after_wear_det_pct": -1.573,
+        "net_gain_after_wear_rob_pct": -0.063
+      }
+    }
+  },
+  "total_exp2_sec": 519.0
+}

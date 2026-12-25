@@ -1,0 +1,300 @@
+{
+  "dataset_summary": {
+    "num_images": 120,
+    "num_unique_video_sources": 23,
+    "total_gt_swimmers": 546,
+    "baseline_tp": 344,
+    "baseline_recall_pct": 63.0,
+    "baseline_fp_vessel": 156,
+    "baseline_fp_water": 122,
+    "high_altitude_ge60m_audit": {
+      "gt_swimmers": 66,
+      "baseline_1280_tp": 22,
+      "baseline_1280_recall_pct": 33.33,
+      "baseline_1280_fp": 9,
+      "superzoom_640to1280_conf015_tp": 32,
+      "superzoom_640to1280_conf015_recall_pct": 48.48,
+      "superzoom_640to1280_conf015_fp": 39
+    }
+  },
+  "throughput_4k_real_yolo11m_bf16": {
+    "global_1280_only_1tile_b4": {
+      "tiles_per_4k_frame": 1,
+      "frame_batch_size": 4,
+      "total_4k_frames_measured": 400,
+      "fps_4k": 143.97,
+      "latency_ms_per_4k_frame": 6.95
+    },
+    "baseline_4k_9tiles_single_frame": {
+      "tiles_per_4k_frame": 9,
+      "frame_batch_size": 1,
+      "total_4k_frames_measured": 90,
+      "fps_4k": 19.06,
+      "latency_ms_per_4k_frame": 52.47
+    },
+    "baseline_4k_9tiles_batched4_frames": {
+      "tiles_per_4k_frame": 9,
+      "frame_batch_size": 4,
+      "total_4k_frames_measured": 320,
+      "fps_4k": 17.25,
+      "latency_ms_per_4k_frame": 57.95
+    },
+    "superzoom_4k_37tiles_single_frame": {
+      "tiles_per_4k_frame": 37,
+      "frame_batch_size": 1,
+      "total_4k_frames_measured": 45,
+      "fps_4k": 4.12,
+      "latency_ms_per_4k_frame": 242.67
+    }
+  },
+  "context_separation_5fold": {
+    "raw_yolo11m_conf": {
+      "scheme": "raw_yolo11m_conf",
+      "auroc_swimmer_vs_all_fp": 71.93,
+      "auroc_swimmer_vs_vessel_fp": 73.09,
+      "candidate_ece_pct": 10.26,
+      "operating_points": {
+        "loss_le_2.0pp": {
+          "swimmer_recall_pct": 61.36,
+          "recall_loss_pp": 1.65,
+          "remaining_vessel_fp": 133,
+          "vessel_fp_removed_pct": 14.74,
+          "remaining_water_fp": 99,
+          "water_fp_removed_pct": 18.85,
+          "total_fp_removed_pct": 16.55
+        },
+        "loss_le_1.0pp": {
+          "swimmer_recall_pct": 62.09,
+          "recall_loss_pp": 0.92,
+          "remaining_vessel_fp": 143,
+          "vessel_fp_removed_pct": 8.33,
+          "remaining_water_fp": 109,
+          "water_fp_removed_pct": 10.66,
+          "total_fp_removed_pct": 9.35
+        },
+        "loss_le_0.5pp": {
+          "swimmer_recall_pct": 63.0,
+          "recall_loss_pp": 0.0,
+          "remaining_vessel_fp": 156,
+          "vessel_fp_removed_pct": 0.0,
+          "remaining_water_fp": 122,
+          "water_fp_removed_pct": 0.0,
+          "total_fp_removed_pct": 0.0
+        }
+      }
+    },
+    "image_grouped_visual_patch_only": {
+      "scheme": "5fold_image_grouped_visual_patch_only",
+      "auroc_swimmer_vs_all_fp": 86.16,
+      "auroc_swimmer_vs_vessel_fp": 99.17,
+      "candidate_ece_pct": 6.3,
+      "operating_points": {
+        "loss_le_2.0pp": {
+          "swimmer_recall_pct": 61.17,
+          "recall_loss_pp": 1.83,
+          "remaining_vessel_fp": 1,
+          "vessel_fp_removed_pct": 99.36,
+          "remaining_water_fp": 86,
+          "water_fp_removed_pct": 29.51,
+          "total_fp_removed_pct": 68.71
+        },
+        "loss_le_1.0pp": {
+          "swimmer_recall_pct": 62.09,
+          "recall_loss_pp": 0.92,
+          "remaining_vessel_fp": 4,
+          "vessel_fp_removed_pct": 97.44,
+          "remaining_water_fp": 95,
+          "water_fp_removed_pct": 22.13,
+          "total_fp_removed_pct": 64.39
+        },
+        "loss_le_0.5pp": {
+          "swimmer_recall_pct": 62.64,
+          "recall_loss_pp": 0.37,
+          "remaining_vessel_fp": 13,
+          "vessel_fp_removed_pct": 91.67,
+          "remaining_water_fp": 99,
+          "water_fp_removed_pct": 18.85,
+          "total_fp_removed_pct": 59.71
+        }
+      }
+    },
+    "image_grouped_pred_boat_geom_only": {
+      "scheme": "5fold_image_grouped_pred_boat_geom_only",
+      "auroc_swimmer_vs_all_fp": 91.02,
+      "auroc_swimmer_vs_vessel_fp": 99.67,
+      "candidate_ece_pct": 3.62,
+      "operating_points": {
+        "loss_le_2.0pp": {
+          "swimmer_recall_pct": 61.17,
+          "recall_loss_pp": 1.83,
+          "remaining_vessel_fp": 6,
+          "vessel_fp_removed_pct": 96.15,
+          "remaining_water_fp": 85,
+          "water_fp_removed_pct": 30.33,
+          "total_fp_removed_pct": 67.27
+        },
+        "loss_le_1.0pp": {
+          "swimmer_recall_pct": 62.09,
+          "recall_loss_pp": 0.92,
+          "remaining_vessel_fp": 6,
+          "vessel_fp_removed_pct": 96.15,
+          "remaining_water_fp": 95,
+          "water_fp_removed_pct": 22.13,
+          "total_fp_removed_pct": 63.67
+        },
+        "loss_le_0.5pp": {
+          "swimmer_recall_pct": 62.64,
+          "recall_loss_pp": 0.37,
+          "remaining_vessel_fp": 10,
+          "vessel_fp_removed_pct": 93.59,
+          "remaining_water_fp": 100,
+          "water_fp_removed_pct": 18.03,
+          "total_fp_removed_pct": 60.43
+        }
+      }
+    },
+    "image_grouped_fused_pred_boat": {
+      "scheme": "5fold_image_grouped_patch_cnn_plus_pred_boat_geom",
+      "auroc_swimmer_vs_all_fp": 87.75,
+      "auroc_swimmer_vs_vessel_fp": 99.28,
+      "candidate_ece_pct": 6.1,
+      "operating_points": {
+        "loss_le_2.0pp": {
+          "swimmer_recall_pct": 61.17,
+          "recall_loss_pp": 1.83,
+          "remaining_vessel_fp": 1,
+          "vessel_fp_removed_pct": 99.36,
+          "remaining_water_fp": 86,
+          "water_fp_removed_pct": 29.51,
+          "total_fp_removed_pct": 68.71
+        },
+        "loss_le_1.0pp": {
+          "swimmer_recall_pct": 62.09,
+          "recall_loss_pp": 0.92,
+          "remaining_vessel_fp": 4,
+          "vessel_fp_removed_pct": 97.44,
+          "remaining_water_fp": 97,
+          "water_fp_removed_pct": 20.49,
+          "total_fp_removed_pct": 63.67
+        },
+        "loss_le_0.5pp": {
+          "swimmer_recall_pct": 62.64,
+          "recall_loss_pp": 0.37,
+          "remaining_vessel_fp": 5,
+          "vessel_fp_removed_pct": 96.79,
+          "remaining_water_fp": 98,
+          "water_fp_removed_pct": 19.67,
+          "total_fp_removed_pct": 62.95
+        }
+      }
+    },
+    "image_grouped_fused_oracle_gt_boat": {
+      "scheme": "5fold_image_grouped_fused_oracle_gt_boat",
+      "auroc_swimmer_vs_all_fp": 87.87,
+      "auroc_swimmer_vs_vessel_fp": 99.39,
+      "candidate_ece_pct": 6.01,
+      "operating_points": {
+        "loss_le_2.0pp": {
+          "swimmer_recall_pct": 61.17,
+          "recall_loss_pp": 1.83,
+          "remaining_vessel_fp": 1,
+          "vessel_fp_removed_pct": 99.36,
+          "remaining_water_fp": 90,
+          "water_fp_removed_pct": 26.23,
+          "total_fp_removed_pct": 67.27
+        },
+        "loss_le_1.0pp": {
+          "swimmer_recall_pct": 62.09,
+          "recall_loss_pp": 0.92,
+          "remaining_vessel_fp": 1,
+          "vessel_fp_removed_pct": 99.36,
+          "remaining_water_fp": 90,
+          "water_fp_removed_pct": 26.23,
+          "total_fp_removed_pct": 67.27
+        },
+        "loss_le_0.5pp": {
+          "swimmer_recall_pct": 62.64,
+          "recall_loss_pp": 0.37,
+          "remaining_vessel_fp": 3,
+          "vessel_fp_removed_pct": 98.08,
+          "remaining_water_fp": 96,
+          "water_fp_removed_pct": 21.31,
+          "total_fp_removed_pct": 64.39
+        }
+      }
+    },
+    "video_source_grouped_fused_pred_boat": {
+      "scheme": "5fold_video_source_grouped_patch_cnn_plus_pred_boat_geom",
+      "auroc_swimmer_vs_all_fp": 85.76,
+      "auroc_swimmer_vs_vessel_fp": 99.58,
+      "candidate_ece_pct": 9.99,
+      "operating_points": {
+        "loss_le_2.0pp": {
+          "swimmer_recall_pct": 61.17,
+          "recall_loss_pp": 1.83,
+          "remaining_vessel_fp": 5,
+          "vessel_fp_removed_pct": 96.79,
+          "remaining_water_fp": 88,
+          "water_fp_removed_pct": 27.87,
+          "total_fp_removed_pct": 66.55
+        },
+        "loss_le_1.0pp": {
+          "swimmer_recall_pct": 62.09,
+          "recall_loss_pp": 0.92,
+          "remaining_vessel_fp": 9,
+          "vessel_fp_removed_pct": 94.23,
+          "remaining_water_fp": 103,
+          "water_fp_removed_pct": 15.57,
+          "total_fp_removed_pct": 59.71
+        },
+        "loss_le_0.5pp": {
+          "swimmer_recall_pct": 62.64,
+          "recall_loss_pp": 0.37,
+          "remaining_vessel_fp": 15,
+          "vessel_fp_removed_pct": 90.38,
+          "remaining_water_fp": 106,
+          "water_fp_removed_pct": 13.11,
+          "total_fp_removed_pct": 56.47
+        }
+      }
+    }
+  },
+  "altitude_detection_curve_pd_h": {
+    "n_gt_swimmers_with_known_altitude": 366,
+    "ece_before_filter_pct": 6.05,
+    "brier_before_filter": 0.2249,
+    "ece_after_filter_pct": 3.18,
+    "brier_after_filter": 0.2288,
+    "altitude_bands": {
+      "lt_20m": {
+        "n_swimmers": 35,
+        "empirical_pd_before_pct": 71.43,
+        "predicted_pd_before_pct": 75.87,
+        "empirical_pd_after_filter_pct": 65.71,
+        "predicted_pd_after_filter_pct": 73.81
+      },
+      "20_to_40m": {
+        "n_swimmers": 189,
+        "empirical_pd_before_pct": 76.72,
+        "predicted_pd_before_pct": 67.27,
+        "empirical_pd_after_filter_pct": 75.66,
+        "predicted_pd_after_filter_pct": 65.71
+      },
+      "40_to_60m": {
+        "n_swimmers": 76,
+        "empirical_pd_before_pct": 32.89,
+        "predicted_pd_before_pct": 59.52,
+        "empirical_pd_after_filter_pct": 32.89,
+        "predicted_pd_after_filter_pct": 58.51
+      },
+      "ge_60m": {
+        "n_swimmers": 66,
+        "empirical_pd_before_pct": 33.33,
+        "predicted_pd_before_pct": 28.92,
+        "empirical_pd_after_filter_pct": 33.33,
+        "predicted_pd_after_filter_pct": 29.52
+      }
+    }
+  },
+  "elapsed_sec": 567.16
+}

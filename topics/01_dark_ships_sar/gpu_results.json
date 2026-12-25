@@ -1,0 +1,366 @@
+{
+  "dataset_counts": {
+    "train_total": 6938,
+    "val_total": 1735,
+    "val_negatives": 725,
+    "test_total": 3172,
+    "test_negatives": 1778,
+    "test_lt25m": 406,
+    "test_25to50m": 307,
+    "test_ge50m": 407
+  },
+  "baseline_4layer_cnn_3seed_mean": {
+    "val_calibrated": {
+      "fpr_5.00pct": {
+        "target_fpr_pct": 5.0,
+        "val_neg_expected_count": 36.25,
+        "realized_test_fpr_pct": 3.04,
+        "all_ships_recall_pct": 96.53,
+        "lt_25m_recall_pct": 96.14,
+        "25_to_50m_recall_pct": 98.92,
+        "ge_50m_recall_pct": 99.34,
+        "lt_25m_recall_std": 0.84
+      },
+      "fpr_1.00pct": {
+        "target_fpr_pct": 1.0,
+        "val_neg_expected_count": 7.25,
+        "realized_test_fpr_pct": 0.66,
+        "all_ships_recall_pct": 88.38,
+        "lt_25m_recall_pct": 83.5,
+        "25_to_50m_recall_pct": 97.29,
+        "ge_50m_recall_pct": 96.81,
+        "lt_25m_recall_std": 2.09
+      },
+      "fpr_0.50pct": {
+        "target_fpr_pct": 0.5,
+        "val_neg_expected_count": 3.62,
+        "realized_test_fpr_pct": 0.36,
+        "all_ships_recall_pct": 84.0,
+        "lt_25m_recall_pct": 77.1,
+        "25_to_50m_recall_pct": 94.25,
+        "ge_50m_recall_pct": 93.86,
+        "lt_25m_recall_std": 4.68
+      },
+      "fpr_0.20pct": {
+        "target_fpr_pct": 0.2,
+        "val_neg_expected_count": 1.45,
+        "realized_test_fpr_pct": 0.26,
+        "all_ships_recall_pct": 79.67,
+        "lt_25m_recall_pct": 71.92,
+        "25_to_50m_recall_pct": 91.53,
+        "ge_50m_recall_pct": 90.5,
+        "lt_25m_recall_std": 4.57
+      },
+      "fpr_0.10pct": {
+        "target_fpr_pct": 0.1,
+        "val_neg_expected_count": 0.72,
+        "realized_test_fpr_pct": 0.22,
+        "all_ships_recall_pct": 76.85,
+        "lt_25m_recall_pct": 68.31,
+        "25_to_50m_recall_pct": 89.36,
+        "ge_50m_recall_pct": 88.21,
+        "lt_25m_recall_std": 4.53
+      }
+    },
+    "test_exact_roc": {
+      "fpr_5.00pct": {
+        "exact_test_fpr_pct": 5.01,
+        "all_ships_recall_pct": 98.59,
+        "lt_25m_recall_pct": 98.93,
+        "25_to_50m_recall_pct": 99.67,
+        "ge_50m_recall_pct": 99.67
+      },
+      "fpr_1.00pct": {
+        "exact_test_fpr_pct": 1.01,
+        "all_ships_recall_pct": 91.56,
+        "lt_25m_recall_pct": 88.91,
+        "25_to_50m_recall_pct": 97.83,
+        "ge_50m_recall_pct": 97.87
+      },
+      "fpr_0.50pct": {
+        "exact_test_fpr_pct": 0.51,
+        "all_ships_recall_pct": 87.42,
+        "lt_25m_recall_pct": 82.27,
+        "25_to_50m_recall_pct": 96.63,
+        "ge_50m_recall_pct": 96.31
+      },
+      "fpr_0.20pct": {
+        "exact_test_fpr_pct": 0.23,
+        "all_ships_recall_pct": 78.24,
+        "lt_25m_recall_pct": 70.6,
+        "25_to_50m_recall_pct": 89.9,
+        "ge_50m_recall_pct": 89.11
+      },
+      "fpr_0.10pct": {
+        "exact_test_fpr_pct": 0.11,
+        "all_ships_recall_pct": 73.19,
+        "lt_25m_recall_pct": 64.86,
+        "25_to_50m_recall_pct": 87.62,
+        "ge_50m_recall_pct": 83.29
+      }
+    },
+    "small_lt25m_mean_recall_under_1pct_fpr": 79.97
+  },
+  "single_deep_resnet_se": {
+    "val_calibrated": {
+      "fpr_5.00pct": {
+        "target_fpr_pct": 5.0,
+        "val_neg_expected_count": 36.25,
+        "realized_test_fpr_pct": 3.6,
+        "all_ships_recall_pct": 99.14,
+        "lt_25m_recall_pct": 99.75,
+        "25_to_50m_recall_pct": 99.35,
+        "ge_50m_recall_pct": 99.75
+      },
+      "fpr_1.00pct": {
+        "target_fpr_pct": 1.0,
+        "val_neg_expected_count": 7.25,
+        "realized_test_fpr_pct": 0.562,
+        "all_ships_recall_pct": 94.98,
+        "lt_25m_recall_pct": 94.58,
+        "25_to_50m_recall_pct": 98.7,
+        "ge_50m_recall_pct": 99.02
+      },
+      "fpr_0.50pct": {
+        "target_fpr_pct": 0.5,
+        "val_neg_expected_count": 3.62,
+        "realized_test_fpr_pct": 0.45,
+        "all_ships_recall_pct": 94.05,
+        "lt_25m_recall_pct": 93.35,
+        "25_to_50m_recall_pct": 97.72,
+        "ge_50m_recall_pct": 99.02
+      },
+      "fpr_0.20pct": {
+        "target_fpr_pct": 0.2,
+        "val_neg_expected_count": 1.45,
+        "realized_test_fpr_pct": 0.394,
+        "all_ships_recall_pct": 92.83,
+        "lt_25m_recall_pct": 91.38,
+        "25_to_50m_recall_pct": 97.39,
+        "ge_50m_recall_pct": 99.02
+      },
+      "fpr_0.10pct": {
+        "target_fpr_pct": 0.1,
+        "val_neg_expected_count": 0.72,
+        "realized_test_fpr_pct": 0.281,
+        "all_ships_recall_pct": 92.61,
+        "lt_25m_recall_pct": 91.13,
+        "25_to_50m_recall_pct": 97.39,
+        "ge_50m_recall_pct": 99.02
+      }
+    },
+    "test_exact_roc": {
+      "fpr_5.00pct": {
+        "exact_test_fpr_pct": 5.006,
+        "all_ships_recall_pct": 99.71,
+        "lt_25m_recall_pct": 99.75,
+        "25_to_50m_recall_pct": 100.0,
+        "ge_50m_recall_pct": 100.0
+      },
+      "fpr_1.00pct": {
+        "exact_test_fpr_pct": 1.012,
+        "all_ships_recall_pct": 96.63,
+        "lt_25m_recall_pct": 96.8,
+        "25_to_50m_recall_pct": 98.7,
+        "ge_50m_recall_pct": 99.51
+      },
+      "fpr_0.50pct": {
+        "exact_test_fpr_pct": 0.506,
+        "all_ships_recall_pct": 94.91,
+        "lt_25m_recall_pct": 94.33,
+        "25_to_50m_recall_pct": 98.7,
+        "ge_50m_recall_pct": 99.02
+      },
+      "fpr_0.20pct": {
+        "exact_test_fpr_pct": 0.225,
+        "all_ships_recall_pct": 91.75,
+        "lt_25m_recall_pct": 89.9,
+        "25_to_50m_recall_pct": 97.07,
+        "ge_50m_recall_pct": 99.02
+      },
+      "fpr_0.10pct": {
+        "exact_test_fpr_pct": 0.112,
+        "all_ships_recall_pct": 89.6,
+        "lt_25m_recall_pct": 85.71,
+        "25_to_50m_recall_pct": 95.77,
+        "ge_50m_recall_pct": 99.02
+      }
+    },
+    "small_lt25m_mean_recall_under_1pct_fpr": 92.79
+  },
+  "deep_ensemble_16_no_tta": {
+    "val_calibrated": {
+      "fpr_5.00pct": {
+        "target_fpr_pct": 5.0,
+        "val_neg_expected_count": 36.25,
+        "realized_test_fpr_pct": 4.162,
+        "all_ships_recall_pct": 99.5,
+        "lt_25m_recall_pct": 99.75,
+        "25_to_50m_recall_pct": 99.67,
+        "ge_50m_recall_pct": 100.0
+      },
+      "fpr_1.00pct": {
+        "target_fpr_pct": 1.0,
+        "val_neg_expected_count": 7.25,
+        "realized_test_fpr_pct": 0.562,
+        "all_ships_recall_pct": 95.12,
+        "lt_25m_recall_pct": 95.07,
+        "25_to_50m_recall_pct": 98.7,
+        "ge_50m_recall_pct": 99.51
+      },
+      "fpr_0.50pct": {
+        "target_fpr_pct": 0.5,
+        "val_neg_expected_count": 3.62,
+        "realized_test_fpr_pct": 0.562,
+        "all_ships_recall_pct": 94.33,
+        "lt_25m_recall_pct": 93.84,
+        "25_to_50m_recall_pct": 98.37,
+        "ge_50m_recall_pct": 99.26
+      },
+      "fpr_0.20pct": {
+        "target_fpr_pct": 0.2,
+        "val_neg_expected_count": 1.45,
+        "realized_test_fpr_pct": 0.562,
+        "all_ships_recall_pct": 94.19,
+        "lt_25m_recall_pct": 93.84,
+        "25_to_50m_recall_pct": 98.37,
+        "ge_50m_recall_pct": 99.26
+      },
+      "fpr_0.10pct": {
+        "target_fpr_pct": 0.1,
+        "val_neg_expected_count": 0.72,
+        "realized_test_fpr_pct": 0.394,
+        "all_ships_recall_pct": 93.83,
+        "lt_25m_recall_pct": 93.35,
+        "25_to_50m_recall_pct": 98.37,
+        "ge_50m_recall_pct": 99.26
+      }
+    },
+    "test_exact_roc": {
+      "fpr_5.00pct": {
+        "exact_test_fpr_pct": 5.006,
+        "all_ships_recall_pct": 99.71,
+        "lt_25m_recall_pct": 99.75,
+        "25_to_50m_recall_pct": 100.0,
+        "ge_50m_recall_pct": 100.0
+      },
+      "fpr_1.00pct": {
+        "exact_test_fpr_pct": 1.012,
+        "all_ships_recall_pct": 97.27,
+        "lt_25m_recall_pct": 98.03,
+        "25_to_50m_recall_pct": 98.7,
+        "ge_50m_recall_pct": 99.51
+      },
+      "fpr_0.50pct": {
+        "exact_test_fpr_pct": 0.506,
+        "all_ships_recall_pct": 93.97,
+        "lt_25m_recall_pct": 93.35,
+        "25_to_50m_recall_pct": 98.37,
+        "ge_50m_recall_pct": 99.26
+      },
+      "fpr_0.20pct": {
+        "exact_test_fpr_pct": 0.225,
+        "all_ships_recall_pct": 91.68,
+        "lt_25m_recall_pct": 89.41,
+        "25_to_50m_recall_pct": 96.74,
+        "ge_50m_recall_pct": 99.02
+      },
+      "fpr_0.10pct": {
+        "exact_test_fpr_pct": 0.112,
+        "all_ships_recall_pct": 87.73,
+        "lt_25m_recall_pct": 83.0,
+        "25_to_50m_recall_pct": 95.44,
+        "ge_50m_recall_pct": 98.53
+      }
+    },
+    "small_lt25m_mean_recall_under_1pct_fpr": 93.4
+  },
+  "deep_ensemble_16_with_8x_tta": {
+    "val_calibrated": {
+      "fpr_5.00pct": {
+        "target_fpr_pct": 5.0,
+        "val_neg_expected_count": 36.25,
+        "realized_test_fpr_pct": 4.106,
+        "all_ships_recall_pct": 99.57,
+        "lt_25m_recall_pct": 99.75,
+        "25_to_50m_recall_pct": 100.0,
+        "ge_50m_recall_pct": 100.0
+      },
+      "fpr_1.00pct": {
+        "target_fpr_pct": 1.0,
+        "val_neg_expected_count": 7.25,
+        "realized_test_fpr_pct": 0.562,
+        "all_ships_recall_pct": 95.48,
+        "lt_25m_recall_pct": 95.07,
+        "25_to_50m_recall_pct": 98.7,
+        "ge_50m_recall_pct": 99.51
+      },
+      "fpr_0.50pct": {
+        "target_fpr_pct": 0.5,
+        "val_neg_expected_count": 3.62,
+        "realized_test_fpr_pct": 0.562,
+        "all_ships_recall_pct": 95.05,
+        "lt_25m_recall_pct": 94.83,
+        "25_to_50m_recall_pct": 98.7,
+        "ge_50m_recall_pct": 99.51
+      },
+      "fpr_0.20pct": {
+        "target_fpr_pct": 0.2,
+        "val_neg_expected_count": 1.45,
+        "realized_test_fpr_pct": 0.45,
+        "all_ships_recall_pct": 94.19,
+        "lt_25m_recall_pct": 93.84,
+        "25_to_50m_recall_pct": 98.37,
+        "ge_50m_recall_pct": 99.26
+      },
+      "fpr_0.10pct": {
+        "target_fpr_pct": 0.1,
+        "val_neg_expected_count": 0.72,
+        "realized_test_fpr_pct": 0.337,
+        "all_ships_recall_pct": 93.76,
+        "lt_25m_recall_pct": 93.1,
+        "25_to_50m_recall_pct": 98.37,
+        "ge_50m_recall_pct": 99.26
+      }
+    },
+    "test_exact_roc": {
+      "fpr_5.00pct": {
+        "exact_test_fpr_pct": 5.006,
+        "all_ships_recall_pct": 99.64,
+        "lt_25m_recall_pct": 99.75,
+        "25_to_50m_recall_pct": 100.0,
+        "ge_50m_recall_pct": 100.0
+      },
+      "fpr_1.00pct": {
+        "exact_test_fpr_pct": 1.012,
+        "all_ships_recall_pct": 97.49,
+        "lt_25m_recall_pct": 98.03,
+        "25_to_50m_recall_pct": 98.7,
+        "ge_50m_recall_pct": 99.51
+      },
+      "fpr_0.50pct": {
+        "exact_test_fpr_pct": 0.506,
+        "all_ships_recall_pct": 94.4,
+        "lt_25m_recall_pct": 94.09,
+        "25_to_50m_recall_pct": 98.37,
+        "ge_50m_recall_pct": 99.26
+      },
+      "fpr_0.20pct": {
+        "exact_test_fpr_pct": 0.225,
+        "all_ships_recall_pct": 92.04,
+        "lt_25m_recall_pct": 90.39,
+        "25_to_50m_recall_pct": 96.74,
+        "ge_50m_recall_pct": 99.02
+      },
+      "fpr_0.10pct": {
+        "exact_test_fpr_pct": 0.112,
+        "all_ships_recall_pct": 88.24,
+        "lt_25m_recall_pct": 83.74,
+        "25_to_50m_recall_pct": 95.44,
+        "ge_50m_recall_pct": 98.53
+      }
+    },
+    "small_lt25m_mean_recall_under_1pct_fpr": 93.9
+  },
+  "elapsed_sec": 2422.25
+}

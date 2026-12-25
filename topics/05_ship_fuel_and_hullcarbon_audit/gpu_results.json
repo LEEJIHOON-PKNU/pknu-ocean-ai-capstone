@@ -1,0 +1,294 @@
+{
+  "cross_ship_generalization": {
+    "CPS_Poseidon": {
+      "n_sailing": 61138,
+      "cal_5pct_rows": 3056,
+      "cal_sog_min_max": [
+        2.04,
+        10.53
+      ],
+      "test_sog_min_max": [
+        2.01,
+        12.1
+      ],
+      "baseline_same_ship_gbdt_wape_pct": 5.04,
+      "baseline_cross_ship_gbdt_5pct_mean_wape_pct": 25.84,
+      "baseline_unconstrained_ols_cubic_5pct_wape_pct": 10.89,
+      "nonneg_physics_prior_only_5pct_wape_pct": 14.76,
+      "gpu_32ens_direct_cross_ship_5pct_scale_wape_pct": 19.85,
+      "gpu_32ens_physics_residual_5pct_adapter_wape_pct": 11.43,
+      "learned_weather_gain_gamma": 0.459,
+      "nonneg_phys_coeffs_v10": [
+        0.283,
+        0.0231,
+        0.185,
+        0.7656
+      ]
+    },
+    "CPS_Triton": {
+      "n_sailing": 18520,
+      "cal_5pct_rows": 926,
+      "cal_sog_min_max": [
+        2.02,
+        8.96
+      ],
+      "test_sog_min_max": [
+        2.01,
+        8.92
+      ],
+      "baseline_same_ship_gbdt_wape_pct": 10.31,
+      "baseline_cross_ship_gbdt_5pct_mean_wape_pct": 30.2,
+      "baseline_unconstrained_ols_cubic_5pct_wape_pct": 9.42,
+      "nonneg_physics_prior_only_5pct_wape_pct": 9.4,
+      "gpu_32ens_direct_cross_ship_5pct_scale_wape_pct": 12.45,
+      "gpu_32ens_physics_residual_5pct_adapter_wape_pct": 8.84,
+      "learned_weather_gain_gamma": 0.335,
+      "nonneg_phys_coeffs_v10": [
+        0.122,
+        0.0305,
+        0.0956,
+        0.0627
+      ]
+    },
+    "OSS_Ceto": {
+      "n_sailing": 6687,
+      "cal_5pct_rows": 334,
+      "cal_sog_min_max": [
+        2.06,
+        4.89
+      ],
+      "test_sog_min_max": [
+        2.01,
+        7.93
+      ],
+      "baseline_same_ship_gbdt_wape_pct": 29.69,
+      "baseline_cross_ship_gbdt_5pct_mean_wape_pct": 39.0,
+      "baseline_unconstrained_ols_cubic_5pct_wape_pct": 36.27,
+      "nonneg_physics_prior_only_5pct_wape_pct": 30.62,
+      "gpu_32ens_direct_cross_ship_5pct_scale_wape_pct": 29.89,
+      "gpu_32ens_physics_residual_5pct_adapter_wape_pct": 29.61,
+      "learned_weather_gain_gamma": 0.295,
+      "nonneg_phys_coeffs_v10": [
+        0.0833,
+        0.4253,
+        0.3313,
+        0.0947
+      ]
+    }
+  },
+  "hullcarbon_biofouling_audit": {
+    "CPS_Poseidon": {
+      "oof_weather_physics_wape_pct": 5.15,
+      "decile_median_ratios_D1_to_D10": [
+        0.9453,
+        0.9938,
+        1.0127,
+        1.0165,
+        1.0166,
+        0.9615,
+        1.008,
+        1.015,
+        0.9814,
+        0.9827
+      ],
+      "decile_mean_ratios_D1_to_D10": [
+        0.9508,
+        0.9999,
+        1.0178,
+        1.0211,
+        1.0219,
+        0.9625,
+        1.0112,
+        1.0179,
+        0.9837,
+        0.9828
+      ],
+      "decile_mean_draft_m": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "decile_aux_fuel_share_pct": [
+        0.26,
+        0.19,
+        0.11,
+        0.08,
+        0.24,
+        0.23,
+        0.65,
+        1.73,
+        0.46,
+        0.04
+      ],
+      "spearman_rho_sample_level": 0.0279,
+      "spearman_rho_decile_level": 0.0061,
+      "net_drift_D10_minus_D1_pct": 3.74,
+      "max_spontaneous_drop_pct": 5.51,
+      "is_monotonic_increasing": false,
+      "confounder_spearman_rho_draft_mean": null,
+      "confounder_spearman_rho_draft_trim": null,
+      "confounder_spearman_rho_aux_fuel_share": 0.1763,
+      "schema_gaps": {
+        "has_timestamp": false,
+        "has_draft": false,
+        "has_stw": true,
+        "has_heading": true,
+        "aux_fuel_cols": [
+          "Consumer_Boiler1_MomentaryFuel",
+          "Consumer_Boiler2_MomentaryFuel"
+        ],
+        "max_index_gap": 1260.0,
+        "num_index_gaps_gt_100": 233
+      }
+    },
+    "CPS_Triton": {
+      "oof_weather_physics_wape_pct": 7.53,
+      "decile_median_ratios_D1_to_D10": [
+        0.9944,
+        1.0167,
+        1.0054,
+        1.0015,
+        1.0295,
+        0.9869,
+        1.0179,
+        1.0245,
+        0.9728,
+        0.9442
+      ],
+      "decile_mean_ratios_D1_to_D10": [
+        1.005,
+        1.0215,
+        1.0131,
+        1.0108,
+        1.0316,
+        0.9917,
+        1.0186,
+        1.0371,
+        0.9818,
+        0.9488
+      ],
+      "decile_mean_draft_m": [
+        5.095,
+        5.256,
+        5.056,
+        5.021,
+        5.48,
+        5.49,
+        5.488,
+        5.411,
+        4.897,
+        4.571
+      ],
+      "decile_aux_fuel_share_pct": [
+        0.09,
+        0.06,
+        0.03,
+        0.85,
+        0.56,
+        0.01,
+        0.01,
+        0.03,
+        0.24,
+        0.06
+      ],
+      "spearman_rho_sample_level": -0.1362,
+      "spearman_rho_decile_level": -0.2727,
+      "net_drift_D10_minus_D1_pct": -5.02,
+      "max_spontaneous_drop_pct": 8.53,
+      "is_monotonic_increasing": false,
+      "confounder_spearman_rho_draft_mean": 0.1855,
+      "confounder_spearman_rho_draft_trim": -0.1922,
+      "confounder_spearman_rho_aux_fuel_share": 0.0814,
+      "schema_gaps": {
+        "has_timestamp": false,
+        "has_draft": true,
+        "has_stw": true,
+        "has_heading": true,
+        "aux_fuel_cols": [
+          "Consumer_Boiler_MomentaryFuel"
+        ],
+        "max_index_gap": 133.0,
+        "num_index_gaps_gt_100": 7
+      }
+    },
+    "OSS_Ceto": {
+      "oof_weather_physics_wape_pct": 20.6,
+      "decile_median_ratios_D1_to_D10": [
+        1.2986,
+        1.339,
+        0.8982,
+        0.8734,
+        0.8237,
+        1.0548,
+        0.7249,
+        0.8075,
+        1.076,
+        1.0926
+      ],
+      "decile_mean_ratios_D1_to_D10": [
+        1.3118,
+        1.3709,
+        1.031,
+        0.8804,
+        0.8108,
+        1.0261,
+        0.7729,
+        0.8284,
+        1.0588,
+        1.1238
+      ],
+      "decile_mean_draft_m": [
+        7.565,
+        7.438,
+        7.33,
+        7.428,
+        7.477,
+        7.47,
+        7.427,
+        7.717,
+        7.852,
+        7.742
+      ],
+      "decile_aux_fuel_share_pct": [
+        0.01,
+        0.02,
+        0.01,
+        0.27,
+        0.15,
+        0.01,
+        0.29,
+        0.0,
+        0.18,
+        0.09
+      ],
+      "spearman_rho_sample_level": -0.2723,
+      "spearman_rho_decile_level": -0.3091,
+      "net_drift_D10_minus_D1_pct": -20.6,
+      "max_spontaneous_drop_pct": 61.41,
+      "is_monotonic_increasing": false,
+      "confounder_spearman_rho_draft_mean": 0.0935,
+      "confounder_spearman_rho_draft_trim": -0.2403,
+      "confounder_spearman_rho_aux_fuel_share": -0.0485,
+      "schema_gaps": {
+        "has_timestamp": false,
+        "has_draft": true,
+        "has_stw": false,
+        "has_heading": false,
+        "aux_fuel_cols": [
+          "Consumer_DeckSupply_MomentaryFuel",
+          "Consumer_Incinerator_MomentaryFuel"
+        ],
+        "max_index_gap": 5783.0,
+        "num_index_gaps_gt_100": 57
+      }
+    }
+  },
+  "elapsed_sec": 192.53
+}

@@ -1,0 +1,16 @@
+{
+  "n_problems": 30,
+  "n_ports": 8,
+  "n_cargo": 140,
+  "cpu_heuristic_cost_mean": 344.57,
+  "cpu_single_ls_cost_mean": 45.38,
+  "gpu_4096_pt_cost_mean": 20.26,
+  "gpu_4096_pure_rehandles_mean": 20.03,
+  "reduction_vs_cpu_heuristic_pct": 94.12,
+  "reduction_vs_cpu_ls_pct": 55.34,
+  "gpu_total_sec_30probs": 8.107,
+  "gpu_sec_per_prob": 0.2702,
+  "gpu_evals_per_sec": 3956120.0,
+  "cpu_evals_per_sec": 2681.0,
+  "eval_throughput_speedup_x": 1475.3
+}
