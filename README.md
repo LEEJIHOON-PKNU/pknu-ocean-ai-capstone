@@ -1,56 +1,92 @@
-# PKNU Ocean-AI Capstone & GPU Research Repository
+# 부경대 해양·수산 AI 캡스톤 주제 평가 레포지토리
 
-> **국립부경대학교(PKNU) AI 부트캠프 · GPU활용 수산·해양 고급캡스톤 · 공모전 · 사업화 연구 제안 통합 레포지토리**  
-> 학교 GPU 서버(`pknu-gpu`, **NVIDIA RTX 6000 Ada 48GB**) 전수 병렬 실증 및 선박 엣지 PC(`pknu-win`, **NVIDIA GeForce RTX 5060 8GB**) 배포 검증 기반
-
----
-
-## 핵심 문서 바로가기
-
-1. **[FINAL_EVALUATION_AND_BEST_TOPIC.md](FINAL_EVALUATION_AND_BEST_TOPIC.md)** — **★ 필독: 전 후보 GPU 실증 종합 평가표(100점 루브릭) & 최종 선정 1위 주제(`FreeSchool-Drift OS`, 95점) 마스터 블루프린트**
-2. **[CAPSTONE_TOPICS.md](CAPSTONE_TOPICS.md)** — 초기 20개 후보 주제 전수 조사 및 누수 제거 감사 원본 보존 (4번·18번 제외 표시 포함)
-3. **[TOP3_BUSINESS_PROPOSALS.md](TOP3_BUSINESS_PROPOSALS.md)** — 1차 사업성 3선 초안 보존 및 `HullCarbon-ROI` 데이터 재감사 교차 안내
-4. **[RESEARCH_PROPOSAL_PLAYBOOK.md](RESEARCH_PROPOSAL_PLAYBOOK.md)** — 4× RTX 6000 Ada 병렬 아키텍처 설계 및 학회·공모전 포화도 감사 매트릭스
-5. **[COURSE_GUIDE.md](COURSE_GUIDE.md)** — 국립부경대 GPU활용 수산·해양 고급캡스톤(15일·135시간) 수업 및 평가 기준서
+초기 후보 20개 주제를 학교 GPU 서버(RTX 6000 Ada)와 엣지 PC(RTX 5060)로 직접 실험하고, **기술성·경제성·데이터 무결성**을 검증해 최종 주제를 선정한 저장소입니다.
 
 ---
 
-## `pknu-gpu` (RTX 6000 Ada) 렌더링 핵심 도표 미리보기
+## 최종 선정 결과 (1위 · 95점)
 
-![전 후보 GPU 판별 및 100점 채점 매트릭스](figures/01_master_topic_evaluation_matrix.png)
+### [원양 참치 자유어군 탐색 & 스마트부이 회수 AI (`FreeSchool-Drift OS`)](topics/00_flagship_freeschool_drift_os/)
 
-- `figures/01_master_topic_evaluation_matrix.png`: 13개 실증 후보 GPU 기술 해자 × 사업성 사분면 및 100점 정량 채점표
-- `figures/02_freeschool_tuna_conformal_map.png`: 최종 1위 코어(`FreeSchool-Tuna` / `FreeSchool-Drift OS`) 인도양 자유어군 배차 지도 및 `+53.5%` CPUE 실증
-- `figures/03_active_drift_32k_kde_and_leeway.png`: CUDA 32,768 입자 연속 KDE 확률장·3km 부표 물리 동화(`95.3%`)·드론 $P_d(h)$ 재수색 실증
-- `figures/04_gpu_3d_warppipe_and_arctic_ice_render.png`: 3D 선박 기관실 50배관 ECO 라우팅(`2%→100%`, 원가 `75%` 절감) 및 북극 유빙 1,024-MPPI(`366.7배` 가속)
-- `figures/05_all_other_topics_gpu_audit.png`: 다크선박 SAR 초저오경보(`0.2% FPR`), 4K 드론 탑승자 문맥 분리, `HullCarbon-ROI` 파울링 비단조성 증명, 해상풍력·북극위성·선박적재 판별
+- **해결하는 문제**: 참치 선망선이 허탕 확률(88.8%)이 높은 바다에서 **어군이 모이는 해역을 예측**하고, 이동 경로 위의 **고가 스마트부이(개당 250만 원)까지 함께 회수**하도록 최적 경로를 추천합니다.
+- **핵심 수요처**: 부경대 부트캠프 참여기업인 **동원산업·신라교역** 등 원양 참치 선단 (허탕 하루당 연료비·입어료 약 3,500만 원 손실).
+- **실험으로 확인한 성능**: 기존 방식 대비 **시간당 어획 효율 53.5% 향상**, 주변 기준 부이 결합 시 **표류 위치 포착률 95.3%** 달성, 선박 조타실 PC(RTX 5060)에서 **0.3초 이내** 실시간 작동.
+- **기대 경제성**: 선박 1척당 연 구독료 5,400만 원 대비 **연 4.5~5.2억 원 비용 절감** (허탕 나흘만 줄여도 1년 구독료 회수).
+
+> **참고**: 이전 유력 후보였던 선체 따개비 세척 시점 추천(`HullCarbon-ROI`)은 실제 운항 데이터를 검증한 결과 **세척 기록·날짜·위경도가 없고 시간 경과에 따른 연료 증가 추세도 나타나지 않아 최종 탈락(60점)** 처리했습니다.
 
 ---
 
-## 주제별 디렉토리 구조 (`topics/`)
+## 종합 평가 그래프
 
-각 폴더에는 해당 주제의 **독창성·단위 경제성·`pknu-gpu` 실증 판별 `README.md`**, **검증/GPU 벤치마크 파이썬 코드**, **실측 결과(`gpu_results.json`)**가 주제별로 완전히 분리 저장되어 있습니다.
+![전 후보 평가 요약](figures/01_master_topic_evaluation_matrix.png)
 
-| 폴더 경로 | 주제 요약 | 최종 판정 |
-|---|---|---|
-| **[topics/00_flagship_freeschool_drift_os/](topics/00_flagship_freeschool_drift_os/)** | **원양 선망 자유어군(Free-School) IPW-Hurdle Conformal 배차 & GPU 전선·스마트부이 회수 OS** | **🏆 최종 선정 1위 (95점)** |
-| **[topics/15_freeschool_tuna_cpue/](topics/15_freeschool_tuna_cpue/)** | 41년 인도양 자유어군 시공간 IPW-Hurdle 320-모델 딥 앙상블 (`+53.5%` 탐색 효율) | **🥈 단독 코어 1위 (89점)** |
-| **[topics/10_active_drift_sar_buoy/](topics/10_active_drift_sar_buoy/)** | 저가 GPS 표류 비콘 물리 동화 & GPU 32,768 연속 KDE 확률장 수색 (`95.3%` 발견율) | **🥉 현장실증 대안 (80점 · 1위 통합)** |
-| **[topics/12_warppipe_engine_room_eco/](topics/12_warppipe_engine_room_eco/)** | 조선소 기관실 50~80배관 설계변경(ECO) GPU 6,400-파동장 라우팅 (재작업 `75%` 절감) | **4위 (71점 · 조선 AX 특화)** |
-| **[topics/03_engine_conformal_alarm/](topics/03_engine_conformal_alarm/)** | 5분 자가보정 5센서 선박 엔진 Conformal 이상 경보 (7,936 모델 · 오경보 `26%→3.9%`) | **5위 (69점)** |
-| [topics/01_dark_ships_sar/](topics/01_dark_ships_sar/) | SAR 위성 다크선박 초저오경보(`0.2% FPR`) 16-멤버 딥 앙상블 (`71.9%→93.8%`) | 기술 상 / 해경 B2G 단독 |
-| [topics/02_drone_person_in_water/](topics/02_drone_person_in_water/) | 4K 수색 드론 선박 탑승자 오탐 문맥 분리 & 고고도(`>=60m`) 탐지 보정 | 10번 보조 모듈 유효 |
-| [topics/04_excluded_arctic_ice_map/](topics/04_excluded_arctic_ice_map/) | 북극항로 야간 SAR 해빙 지도 (297장 확인 코드 보존) | 제외 · 원본 보존 |
-| [topics/05_ship_fuel_and_hullcarbon_audit/](topics/05_ship_fuel_and_hullcarbon_audit/) | 추진 3승 물리신경망 연료 예측 & `HullCarbon-ROI` 파울링 정답 부재 탈락 증명 | 탈락 (60점 · 데이터 결격) |
-| [topics/06_small_boat_collision_camera/](topics/06_small_boat_collision_camera/) | 소형 선박 충돌·어망 부표 경고 카메라 도메인 일반화 분석 | 데이터 접근 제약·국책 중복 |
-| [topics/07_hull_paint_defect_area/](topics/07_hull_paint_defect_area/) | 수리조선소 휴대폰 선체 도장 불량 면적 계측 분석 | 2026 해커톤 수상작 중복 |
-| [topics/08_maritime_accident_rag/](topics/08_maritime_accident_rag/) | 해양안전심판원 재결서 유사 원인 검색 & 근거 인용 검증 | 시장 규모 협소 |
-| [topics/09_arctic_broken_ice_mppi/](topics/09_arctic_broken_ice_mppi/) | 북극 고밀도(40~50%) 유빙 조종 GPU 1,024-롤아웃 MPPI (`366.7배` 가속, `9.2ms`) | 기술 최상 / 민간 시장 협소 |
-| [topics/11_shipyard_block_scheduling/](topics/11_shipyard_block_scheduling/) | 조선소 블록 배치 순수 GPU SA 한계 규명 (강제약 패킹은 MIP/CP-SAT 필요) | 과학적 Negative 판별 |
-| [topics/13_magnetic_climbing_robot/](topics/13_magnetic_climbing_robot/) | 선박 블록 자석발 등반 로봇 Sim-to-Real 한계 판별 | 실물 로봇 부재 |
-| [topics/14_ais_colregs_avoidance/](topics/14_ais_colregs_avoidance/) | 실제 AIS 근접 조우 추출 & COLREGs 충돌회피 판별 | 대기업 상용화 레드오션 |
-| [topics/16_offshore_wind_robust_wake/](topics/16_offshore_wind_robust_wake/) | 울산 해상풍력 풍향 오차(`±6°`)·마모 강건 후류 최적화 (현실 순이득 `+0.44%` 규명) | 현실 경제성 제한 판별 |
-| [topics/17_arctic_cloud_satellite_tasking/](topics/17_arctic_cloud_satellite_tasking/) | 북극항로 구름 회피 위성 촬영 GPU 예보 스케줄링 (유효 영상 `3.1배` 향상 최초 실측) | SAR 대안 대비 상업성 열위 (61점) |
-| [topics/18_excluded_officer_exam_ai/](topics/18_excluded_officer_exam_ai/) | 해기사 시험 풀이 및 법령 근거 제시 AI (고정 500문항 코드 보존) | 제외 · 원본 보존 |
-| [topics/19_vessel_stowage_replanning/](topics/19_vessel_stowage_replanning/) | 다항구 선박 적재 GPU 4,096-체인 Parallel Tempering (`1,475배` 가속 · 재하역 `-94.1%`) | 기술 상 / 실화물 데이터 부재 |
-| [topics/20_underwater_cable_rov/](topics/20_underwater_cable_rov/) | 강조류 해저케이블 추종 수중로봇 Sim-only 한계 판별 | 실물 ROV 부재 |
+<details>
+<summary><b>실험 결과 그래프 4장 더 보기 (클릭)</b></summary>
+<br>
+
+| 참치 자유어군 탐색 지도 (`00`, `15`) | 표류 부이 추적 및 수색 (`00`, `10`) |
+|---|---|
+| ![참치 어군 탐색](figures/02_freeschool_tuna_conformal_map.png) | ![표류 추적](figures/03_active_drift_32k_kde_and_leeway.png) |
+
+| 선박 기관실 배관 & 북극 유빙 제어 (`12`, `09`) | 기타 주제 GPU 검증 요약 (`01`, `02`, `05`, `16`, `17`, `19`) |
+|---|---|
+| ![배관 및 유빙](figures/04_gpu_3d_warppipe_and_arctic_ice_render.png) | ![기타 주제](figures/05_all_other_topics_gpu_audit.png) |
+
+</details>
+
+---
+
+## 주제별 폴더 바로가기 (`topics/`)
+
+제목을 누르면 각 주제의 요약 설명, 실험 코드, 측정 결과(`gpu_results.json`)로 이동합니다.
+
+### 1. 상위 추천 후보 (Top 5)
+
+| 순위 | 주제 | 핵심 실험 결과 | 한 줄 평가 |
+|:---:|---|---|---|
+| **1위** | **[참치 자유어군 탐색 & 부이 회수 통합](topics/00_flagship_freeschool_drift_os/)** | 어획 효율 **+53.5%**, 부이 포착 **95.3%** | **최종 선정 (95점)** · 동원·신라 수요 직결 |
+| **2위** | **[참치 자유어군 해역 예측 단독](topics/15_freeschool_tuna_cpue/)** | 상위 5% 해역 어획 포착률 **38.0% → 51.1%** | **단독 코어 1위 (89점)** · 15일 개발 핵심 |
+| **3위** | **[GPS 표류 비콘 기반 해상 수색](topics/10_active_drift_sar_buoy/)** | 6시간 수색 발견율 **74.2% → 95.3%** | **80점** · 표류 엔진을 최종 1위에 통합 |
+| **4위** | **[선박 기관실 배관 설계변경 자동화](topics/12_warppipe_engine_room_eco/)** | 무충돌 완주 **2% → 100%**, 재작업 **-75.0%** | **71점** · 조선 특화 대회용으로 우수 |
+| **5위** | **[선박 엔진 5분 자가보정 이상 경보](topics/03_engine_conformal_alarm/)** | 오경보율 **26.2% → 3.9%** 억제 | **69점** · 시험대 엔진 1대 데이터 한계 |
+
+### 2. GPU 실험을 마쳤으나 사업성·데이터 한계를 확인한 주제
+
+| 번호 | 주제 | GPU 실험 결과 | 보류·탈락 이유 |
+|:---:|---|---|---|
+| 01 | [위성 SAR 신호 없는 어선 탐지](topics/01_dark_ships_sar/) | 초저오경보 구간 소형선 탐지 **71.9% → 93.8%** | 해경 단독 수요 (민간 반복 매출처 부족) |
+| 02 | [4K 드론 익수자 탐지 & 보트 오탐 제거](topics/02_drone_person_in_water/) | 보트 탑승자 오탐 **96.8%** 제거 | 대회 단골 중복 주제 · 해경 자체 개발 중 |
+| 05 | [선박 연료 예측 & 따개비 추정 감사](topics/05_ship_fuel_and_hullcarbon_audit/) | 새 선박 연료 예측 오차 **-6.7%p** 단축 | **탈락 (60점)** · 따개비 증가 추세·정답 없음 |
+| 09 | [북극 고밀도 유빙 사이 선박 조종](topics/09_arctic_broken_ice_mppi/) | 물리 연산 **367배** 가속, 도달률 **68.4% → 94.5%** | 민간 내빙선 고객 극소수 · 실선 검증 불가 |
+| 11 | [조선소 블록 적치장 배치 최적화](topics/11_shipyard_block_scheduling/) | 탐색 속도 **2,027배** 가속 (지연일수는 열세) | 강제약 배치는 GPU 확률탐색보다 전용 솔버 유리 |
+| 16 | [울산 해상풍력 단지 풍향 제어](topics/16_offshore_wind_robust_wake/) | 풍향 오차·마모 반영 시 순이득 **+0.44%** | 현실 수익성 미미 · 터빈 제어권 접근 불가 |
+| 17 | [북극항로 구름 회피 위성 촬영](topics/17_arctic_cloud_satellite_tasking/) | 맑은 영상 확보량 **3.1배** 향상 | **61점** · 실제 해운사는 구름 뚫는 SAR 위성 사용 |
+| 19 | [다항구 선박 화물 적재 재계획](topics/19_vessel_stowage_replanning/) | 연산 **1,475배** 가속, 재하역 비용 **-94.1%** | 공개된 실제 선사 화물 데이터 없음 |
+
+<details>
+<summary><b>3. 사전 보류 및 제외 주제 8개 보기 (클릭)</b></summary>
+<br>
+
+| 번호 | 주제 | 상태 및 사유 |
+|:---:|---|---|
+| 04 | [북극항로 야간 SAR 해빙 지도](topics/04_excluded_arctic_ice_map/) | 사전 제외 (원본 스크립트 보존) |
+| 06 | [소형 선박 카메라 충돌·부표 경고](topics/06_small_boat_collision_camera/) | 보류 (데이터 신청 제약 및 국책과제 중복) |
+| 07 | [휴대폰 촬영 선체 도장 불량 면적 측정](topics/07_hull_paint_defect_area/) | 보류 (2026 조선 해커톤 수상작 중복) |
+| 08 | [해양안전심판원 사고 재결서 검색](topics/08_maritime_accident_rag/) | 보류 (단순 문서 검색 성격 · 시장 협소) |
+| 13 | [선박 블록 자석발 등반 로봇 제어](topics/13_magnetic_climbing_robot/) | 보류 (실물 로봇 없음 · 기존 업체 상용화) |
+| 14 | [AIS 데이터 기반 선박 충돌회피](topics/14_ais_colregs_avoidance/) | 보류 (논문·대회 과밀 주제 · 대기업 상용화) |
+| 18 | [해기사 시험 풀이 및 법령 근거 AI](topics/18_excluded_officer_exam_ai/) | 사전 제외 (원본 스크립트 보존) |
+| 20 | [강조류 해저케이블 추종 수중로봇](topics/20_underwater_cable_rov/) | 보류 (실물 수중로봇 및 수조 없음) |
+
+</details>
+
+---
+
+## 상세 문서 및 폴더 안내
+
+- **[FINAL_EVALUATION_AND_BEST_TOPIC.md](FINAL_EVALUATION_AND_BEST_TOPIC.md)**: 전체 후보 100점 채점 근거와 최종 1위 주제 상세 설계서
+- **[CAPSTONE_TOPICS.md](CAPSTONE_TOPICS.md)**: 초기 후보 20개 조사 원본 및 데이터 누수 점검 기록
+- **[COURSE_GUIDE.md](COURSE_GUIDE.md)**: 부경대 수산·해양 고급캡스톤(15일·135시간) 수업 기준
+- **[TOP3_BUSINESS_PROPOSALS.md](TOP3_BUSINESS_PROPOSALS.md)** / **[RESEARCH_PROPOSAL_PLAYBOOK.md](RESEARCH_PROPOSAL_PLAYBOOK.md)**: 초기 사업화 초안 및 학회·대회 중복 조사 기록
+- **[figures/](figures/)** · **[checks/](checks/)** · **[archive/](archive/)**: 결과 그래프 모음, 초기 검증 스크립트, 이전 문서 보관함
