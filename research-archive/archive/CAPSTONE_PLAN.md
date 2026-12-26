@@ -1,6 +1,6 @@
 # 캡스톤 실행안: 극지 선박 기자재 사양 대조 도우미
 
-2026년 12월 22일 · 후보 8개의 조사 기록은 [CAPSTONE_TOPICS.md](CAPSTONE_TOPICS.md), 수업 조건은 [COURSE_GUIDE.md](../COURSE_GUIDE.md)에 있다.
+2026년 12월 22일 · 후보 8개의 조사 기록은 [CAPSTONE_TOPICS.md](CAPSTONE_TOPICS.md), 수업 조건은 [COURSE_GUIDE.md](../../COURSE_GUIDE.md)에 있다.
 
 **만들 것** — 부산 조선기자재 회사가 발주처 요구서를 받으면, 조항마다 자사 카탈로그에서 근거를 찾아 `근거 있음 / 명시적 불일치 / 추가 확인`으로 나누고 발주처에 보낼 질의까지 써 주는 도구다. 최종 판정은 담당자가 한다.
 

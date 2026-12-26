@@ -6,11 +6,12 @@ __pycache__/
 .venv/
 venv/
 
-# Unrelated workspace subdirectories & Node artifacts
+# Unrelated workspace subdirectories & Standalone main project repo
 node_modules/
 package.json
 package-lock.json
 library-seat-reservation/
+/freeschool-drift/
 
 # Large raw datasets & model weights (reproducible via download commands in each topic README)
 *.zip
