@@ -2,8 +2,8 @@
 
 > **2026 국립부경대학교 AI 부트캠프 · GPU 활용 수산·해양 고급캡스톤 프로젝트**
 >
-> - **공식 주제명**: **위성 해양 시공간 AI와 GPU 표류 시뮬레이션 기반 원양 자유어군 탐색 및 스마트부이 회수 경로 최적화 시스템**
-> - **공식 부제**: 국제 FAD 규제 대응 및 탐색 손실 저감을 위한 관측 편향 보정 · 최소 어획량 보장 · 실시간 해류 오차 동화
+> - **공식 주제명**: **원양 참치선 조업 해역 배차 및 표류 스마트부이 회수 경로 최적화 시스템**
+> - **공식 부제**: 국제 FAD 규제 대응 및 탐색 손실 저감을 위한 최소 어획량 보장형 위성 해양 AI와 실시간 해류 동화 GPU 시뮬레이션
 >
 > 인공부이(FAD) 규제로 비중이 커진 **자유어군(Free-School) 탐색의 하루 3,500만 원 허탕 손실을 방어**하고, 해류 예보 오차로 떠내려가는 **고가 위성 스마트부이(개당 약 250만 원)를 이동 경로상에서 최적 회수**하도록 안내하는 조타실 광역 의사결정 AI 본선 프로젝트 및 초기 20개 후보 실증 아카이브입니다.
 
@@ -15,9 +15,9 @@
 
 이 워크스페이스는 **① 본선 프로젝트 설계·개발 전용 독립 저장소(`ai-project-draft/`)**, **② 초기 20개 후보 주제 선정 & GPU 실증 아카이브(`research-archive/`)**, **③ 공통 기준 문서(`AGENTS.md`, `COURSE_GUIDE.md`)**의 3단 구조로 운영됩니다.
 
-### 1. 메인 프로젝트 전용 저장소 — 위성 해양 시공간 AI와 GPU 표류 시뮬레이션 기반 원양 자유어군 탐색 및 스마트부이 회수 경로 최적화 시스템 ([`LEEJIHOON-PKNU/ai-project-draft`](https://github.com/LEEJIHOON-PKNU/ai-project-draft))
+### 1. 메인 프로젝트 전용 저장소 — 원양 참치선 조업 해역 배차 및 표류 스마트부이 회수 경로 최적화 시스템 ([`LEEJIHOON-PKNU/ai-project-draft`](https://github.com/LEEJIHOON-PKNU/ai-project-draft))
 
-최종 선정된 본선 프로젝트(**위성 해양 시공간 AI와 GPU 표류 시뮬레이션 기반 원양 자유어군 탐색 및 스마트부이 회수 경로 최적화 시스템**)는 독립 프라이빗 GitHub 저장소([`https://github.com/LEEJIHOON-PKNU/ai-project-draft`](https://github.com/LEEJIHOON-PKNU/ai-project-draft), 로컬 경로 `ai-project-draft/`)로 분리하여 설계·학습·구현·검증을 단계적으로 진행합니다. (상위 저장소와의 중첩 Git 충돌을 막기 위해 `.gitignore`에 `/ai-project-draft/`가 등록되어 있습니다.)
+최종 선정된 본선 프로젝트(**원양 참치선 조업 해역 배차 및 표류 스마트부이 회수 경로 최적화 시스템**)는 독립 프라이빗 GitHub 저장소([`https://github.com/LEEJIHOON-PKNU/ai-project-draft`](https://github.com/LEEJIHOON-PKNU/ai-project-draft), 로컬 경로 `ai-project-draft/`)로 분리하여 설계·학습·구현·검증을 단계적으로 진행합니다. (상위 저장소와의 중첩 Git 충돌을 막기 위해 `.gitignore`에 `/ai-project-draft/`가 등록되어 있습니다.)
 
 - **핵심 차별화**: 스페인 해외 상용 부이 SW(`Satlink`, `Zunibal`, `Marine Instruments`)가 풀지 못하는 **① 어선 방문 편향 미보정, ② 최소 어획 하한 보증 부재, ③ 실시간 주변 부이 해류 동화 부재**의 3대 한계를 해결하며, 동원산업 '다누리호' 어탐 드론(반경 30~50km 근거리 눈)을 목표 1도 해역(약 111km)에 데려다 놓는 상위 광역 내비게이션 역할을 맡습니다.
 - **독립 저장소 내부 구성**:
