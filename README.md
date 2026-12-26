@@ -88,7 +88,6 @@
 
 ## 3. 아카이브 문서 구성
 
-- **[PROJECT_GUIDELINE.md](PROJECT_GUIDELINE.md)**: **팀 프로젝트 실행 마스터 가이드라인 (포지셔닝 · 15일 일정 · 역할 분담 · 현장 검증)**
 - **[FINAL_EVALUATION_AND_BEST_TOPIC.md](FINAL_EVALUATION_AND_BEST_TOPIC.md)**: 전 후보 100점 정량 채점표 및 최종 1위 프로젝트 상세 설계서
 - **[CAPSTONE_TOPICS.md](CAPSTONE_TOPICS.md)**: 초기 20개 후보 주제 원본 조사 및 데이터 무결성 점검 기록
 - **[COURSE_GUIDE.md](COURSE_GUIDE.md)**: 국립부경대학교 GPU 활용 수산·해양 고급캡스톤(15일·135시간) 평가 기준
