@@ -10,19 +10,19 @@
 
 ## 저장소 구성 (한눈에 보기)
 
-이 워크스페이스는 **① 본선 프로젝트 전용 독립 저장소(`freeschool-drift/`)**, **② 초기 20개 후보 주제 선정 & GPU 실증 아카이브(`research-archive/`)**, **③ 공통 기준 문서(`AGENTS.md`, `COURSE_GUIDE.md`)**의 3단 구조로 운영됩니다.
+이 워크스페이스는 **① 본선 프로젝트 설계·개발 전용 독립 저장소(`ai-project-draft/`)**, **② 초기 20개 후보 주제 선정 & GPU 실증 아카이브(`research-archive/`)**, **③ 공통 기준 문서(`AGENTS.md`, `COURSE_GUIDE.md`)**의 3단 구조로 운영됩니다.
 
-### 1. 메인 프로젝트 전용 저장소 — `freeschool-drift/` ([`LEEJIHOON-PKNU/freeschool-drift`](https://github.com/LEEJIHOON-PKNU/freeschool-drift))
+### 1. 메인 프로젝트 전용 저장소 — `ai-project-draft/` ([`LEEJIHOON-PKNU/ai-project-draft`](https://github.com/LEEJIHOON-PKNU/ai-project-draft))
 
-최종 선정된 본선 프로젝트 **`FreeSchool-Drift`**는 독립 프라이빗 GitHub 저장소([`https://github.com/LEEJIHOON-PKNU/freeschool-drift`](https://github.com/LEEJIHOON-PKNU/freeschool-drift), 로컬 경로 `freeschool-drift/`)로 분리하여 개발·검증·배포를 관리합니다. (상위 저장소와의 중첩 Git 충돌을 막기 위해 `.gitignore`에 `/freeschool-drift/`가 등록되어 있습니다.)
+최종 선정된 본선 프로젝트 **`FreeSchool-Drift`**는 독립 프라이빗 GitHub 저장소([`https://github.com/LEEJIHOON-PKNU/ai-project-draft`](https://github.com/LEEJIHOON-PKNU/ai-project-draft), 로컬 경로 `ai-project-draft/`)로 분리하여 설계·학습·구현·검증을 단계적으로 진행합니다. (상위 저장소와의 중첩 Git 충돌을 막기 위해 `.gitignore`에 `/ai-project-draft/`가 등록되어 있습니다.)
 
 - **핵심 차별화**: 스페인 해외 상용 부이 SW(`Satlink`, `Zunibal`, `Marine Instruments`)가 풀지 못하는 **① 어선 방문 편향 미보정, ② 최소 어획 하한 보증 부재, ③ 실시간 주변 부이 해류 동화 부재**의 3대 한계를 해결하며, 동원산업 '다누리호' 어탐 드론(반경 30~50km 근거리 눈)을 목표 1도 해역(약 111km)에 데려다 놓는 상위 광역 내비게이션 역할을 맡습니다.
 - **독립 저장소 내부 구성**:
-  - `data/` — 시간순 무누수(`학습 → 검증·보정 → 미래 평가`) 데이터 분할 규약 및 `verify_no_leakage.py`
-  - `models/hurdle_tuna/` — 어선 방문 편향 보정(`IPW`) + 2단계 분리 예측(`Hurdle`) + 85% 최소 보장 어획선(`Conformal`) 모델
-  - `models/buoy_drift/` — 인근 기준 부이 실시간 해류 오차 보정 + GPU 32,768개 다수 입자 표류·회수 추적 엔진
-  - `verification/` — 실시간 대양 라이브 채점 · 부산 연안 실물 비콘 실험 · 위성 선단 대조 · 조타실 오프라인 극한 검증
-  - `api/` · `web/` · `figures/` — 조타실 엣지 추론·손익분기 `FastAPI` 서버, 광역 내비게이션 지도 UI, 대표 실험 시각화 도표
+  - `README.md` / `AGENTS.md` / `COURSE_GUIDE.md` — 프로젝트 방향성, 4대 사용 데이터 명세, 모델·시스템 및 4대 현장 실전 검증 설계 가이드라인
+  - `data/` — 시계열 무누수(`학습 → 검증·보정 → 미래 평가`) 데이터 파이프라인 (구현 예정)
+  - `models/` — 방문 편향 보정(`IPW`) + 2단계 분리 예측(`Hurdle`) + 85% 최소 어획 보장선(`Split-Conformal`) 및 주변 부이 실시간 해류 동화 + GPU 32,768 입자 표류·회수 모듈 (구현 예정)
+  - `verification/` — 실시간 대양 라이브 채점 · 부산 연안 실물 비콘 실험 · 위성 선단 대조 · 조타실 오프라인 극한 검증 (구현 예정)
+  - `api/` · `web/` · `notes/` — 조타실 엣지 추론 `FastAPI`, 통합 내비게이션 지도 UI, 직접 정리하는 학습·실험 노트 (구현 예정)
 
 ---
 
