@@ -12,4 +12,4 @@
 | **4위 (71점)** | [`12_warppipe_engine_room_eco/`](12_warppipe_engine_room_eco/) | 선박 기관실 배관 설계변경 GPU 자동 라우팅 (재작업 원가 `-75%`) |
 | **5위 (69점)** | [`03_engine_conformal_alarm/`](03_engine_conformal_alarm/) | 선박 엔진 5분 자가보정 5센서 이상 경보 (오경보 `26.2% → 3.9%`) |
 
-나머지 폴더(`01`~`20`)의 전체 비교와 보류·제외 사유는 루트 [`../README.md`](../README.md)에서 한눈에 볼 수 있습니다.
+나머지 폴더(`01`∼`20`)의 전체 비교와 보류·제외 사유는 루트 [`../README.md`](../README.md)에서 한눈에 볼 수 있습니다.
