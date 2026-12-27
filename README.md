@@ -4,6 +4,7 @@
 >
 > - **공식 주제명**: **원양 참치 어선의 헛항해 손실 예방을 위한 실시간 해류 보정 어장 탐색 및 스마트부이 회수 AI**
 > - **공식 부제**: 어선 방문 편향 보정 · 85% 예측 하한 추론 · GPU 다수 입자 표류 시뮬레이션 기반 조타실 내비게이션
+> - **영문 주제명**: *Real-Time Current-Corrected Tuna Search and Smart-Buoy Recovery AI for Preventing Empty-Voyage Losses*
 >
 > 인공부이(FAD) 규제로 비중이 커진 **자유어군(Free-School) 탐색의 하루 3,500만 원 허탕 리스크를 제어**하고, 해류 예보 오차로 떠내려가는 **고가 위성 스마트부이(개당 약 250만 원)를 이동 경로상에서 최적 회수**하도록 안내하는 조타실 광역 의사결정 AI 본선 프로젝트 및 초기 20개 후보 실증 아카이브입니다.
 
@@ -13,11 +14,11 @@
 
 ## 저장소 구성 (한눈에 보기)
 
-이 워크스페이스는 **① 본선 프로젝트 설계·개발 전용 독립 저장소(`ai-project-draft/`)**, **② 초기 20개 후보 주제 선정 & GPU 실증 아카이브(`research-archive/`)**, **③ 공통 기준 문서(`AGENTS.md`, `COURSE_GUIDE.md`)**의 3단 구조로 운영됩니다.
+이 워크스페이스는 **① 본선 프로젝트 설계·개발 전용 독립 저장소(`tuna-smartbuoy-ai/`)**, **② 초기 20개 후보 주제 선정 & GPU 실증 아카이브(`research-archive/`)**, **③ 공통 기준 문서(`AGENTS.md`, `COURSE_GUIDE.md`)**의 3단 구조로 운영됩니다.
 
-### 1. 메인 프로젝트 전용 저장소 — 원양 참치 어선의 헛항해 손실 예방을 위한 실시간 해류 보정 어장 탐색 및 스마트부이 회수 AI ([`LEEJIHOON-PKNU/ai-project-draft`](https://github.com/LEEJIHOON-PKNU/ai-project-draft))
+### 1. 메인 프로젝트 전용 저장소 — 원양 참치 어선의 헛항해 손실 예방을 위한 실시간 해류 보정 어장 탐색 및 스마트부이 회수 AI ([`LEEJIHOON-PKNU/tuna-smartbuoy-ai`](https://github.com/LEEJIHOON-PKNU/tuna-smartbuoy-ai))
 
-최종 선정된 본선 프로젝트(**원양 참치 어선의 헛항해 손실 예방을 위한 실시간 해류 보정 어장 탐색 및 스마트부이 회수 AI**)는 독립 프라이빗 GitHub 저장소([`https://github.com/LEEJIHOON-PKNU/ai-project-draft`](https://github.com/LEEJIHOON-PKNU/ai-project-draft), 로컬 경로 `ai-project-draft/`)로 분리하여 설계·학습·구현·검증을 단계적으로 진행합니다. (상위 저장소와의 중첩 Git 충돌을 막기 위해 `.gitignore`에 `/ai-project-draft/`가 등록되어 있습니다.)
+최종 선정된 본선 프로젝트(**원양 참치 어선의 헛항해 손실 예방을 위한 실시간 해류 보정 어장 탐색 및 스마트부이 회수 AI**)는 독립 프라이빗 GitHub 저장소([`https://github.com/LEEJIHOON-PKNU/tuna-smartbuoy-ai`](https://github.com/LEEJIHOON-PKNU/tuna-smartbuoy-ai), 로컬 경로 `tuna-smartbuoy-ai/`)로 분리하여 설계·학습·구현·검증을 단계적으로 진행합니다. (상위 저장소와의 중첩 Git 충돌을 막기 위해 `.gitignore`에 `/tuna-smartbuoy-ai/`가 등록되어 있습니다.)
 
 - **핵심 차별화**: 스페인 해외 상용 부이 SW(`Satlink`, `Zunibal`, `Marine Instruments`)가 풀지 못하는 **① 어선 방문 편향 미보정, ② 통계적 예측 하한(85% 하한 신뢰구간) 및 예측 하한 기반 손실 브레이크 부재, ③ 실시간 주변 부이 해류 동화 부재**의 3대 한계를 해결하며, 동원산업 '다누리호' 어탐 드론(반경 30~50km 근거리 눈)을 목표 1도 해역(약 111km)에 데려다 놓는 상위 광역 내비게이션 역할을 맡습니다.
 - **독립 저장소 내부 구성**:

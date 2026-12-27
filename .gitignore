@@ -11,7 +11,7 @@ node_modules/
 package.json
 package-lock.json
 library-seat-reservation/
-/ai-project-draft/
+/tuna-smartbuoy-ai/
 
 # Large raw datasets & model weights (reproducible via download commands in each topic README)
 *.zip
